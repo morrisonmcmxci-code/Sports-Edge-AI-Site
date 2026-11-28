@@ -215,6 +215,9 @@ function render(){
      '<div class="prob"><span>Mean absolute projection error</span><strong>'+(p.mean_absolute_error==null?"—":Number(p.mean_absolute_error).toFixed(2))+'</strong></div>'+
      '<p class="muted mini">Both prop sides and multiple books may be counted; results are correlated, not independent.</p></article>';
    }).join("")+
+   '<h3 style="grid-column:1/-1">Archived winner audit · November 24–27, 2026</h3>'+
+   ([["nba","Challenger",17,23],["nba","Advanced",7,11],["nba","Production",14,23],["nba","Hybrid",14,23],["nba","Baseline",13,22],["nfl","Production",2,5]].filter(r=>filter==="all"||r[0]===filter).map(r=>'<article class="card"><div class="top"><span class="pill">'+safe(r[0].toUpperCase())+'</span><span>'+safe(r[1])+'</span></div><div class="prob"><span>Correct / graded</span><strong>'+r[2]+'/'+r[3]+'</strong></div><div class="prob"><span>Winner accuracy</span><strong>'+(100*r[2]/r[3]).toFixed(1)+'%</strong></div></article>').join(""))+
+   '<p class="muted wide">Fixed historical audit of archived pregame predictions. Different model coverage; no promotion decision. No archived prop lines for this period; spread and total accuracy not evaluated.</p>'+
    '<h3 style="grid-column:1/-1">Recently graded player props</h3>'+
    ((data.recent_results||[]).filter(r=>filter==="all"||r.league===filter).slice(0,30).map(r=>
      '<article class="card"><div class="top"><span class="pill">'+safe(r.league.toUpperCase())+'</span><strong>'+safe(r.result.toUpperCase())+'</strong></div>'+
