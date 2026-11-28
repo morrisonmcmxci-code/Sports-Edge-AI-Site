@@ -1,132 +1,154 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-27",
   "timezone": "America/Chicago",
-  "generated_at": "2026-11-26T22:32:53.934882+00:00",
+  "generated_at": "2026-11-28T12:50:21.703146+00:00",
   "scope": "frozen pregame winner forecasts; not spread, prop, or betting ROI",
   "by_league": {
     "nba": {
-      "games": 9,
-      "correct": 7,
-      "accuracy": 0.7778,
-      "brier": 0.16453
+      "games": 11,
+      "correct": 6,
+      "accuracy": 0.5455,
+      "brier": 0.26171
     },
     "nfl": {
       "games": 1,
-      "correct": 1,
-      "accuracy": 1.0,
-      "brier": 0.155
+      "correct": 0,
+      "accuracy": 0.0,
+      "brier": 0.26874
     }
   },
   "games": [
     {
-      "game_id": "401909317",
+      "game_id": "401873083",
+      "league": "nfl",
+      "matchup": "Denver Broncos @ Pittsburgh Steelers",
+      "predicted_winner": "Denver Broncos",
+      "actual_winner": "Pittsburgh Steelers",
+      "correct": false,
+      "confidence": 0.5184,
+      "brier": 0.26874,
+      "captured_at": "2026-11-23T23:58:28.268950+00:00"
+    },
+    {
+      "game_id": "401909326",
       "league": "nba",
-      "matchup": "Miami Heat @ Philadelphia 76ers",
+      "matchup": "Miami Heat @ New York Knicks",
+      "predicted_winner": "New York Knicks",
+      "actual_winner": "Miami Heat",
+      "correct": false,
+      "confidence": 0.6273,
+      "brier": 0.39351,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
+    },
+    {
+      "game_id": "401909327",
+      "league": "nba",
+      "matchup": "Milwaukee Bucks @ Detroit Pistons",
+      "predicted_winner": "Detroit Pistons",
+      "actual_winner": "Detroit Pistons",
+      "correct": true,
+      "confidence": 0.84,
+      "brier": 0.0256,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
+    },
+    {
+      "game_id": "401909328",
+      "league": "nba",
+      "matchup": "Philadelphia 76ers @ Indiana Pacers",
       "predicted_winner": "Philadelphia 76ers",
       "actual_winner": "Philadelphia 76ers",
       "correct": true,
-      "confidence": 0.5906,
-      "brier": 0.16761,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
+      "confidence": 0.5596,
+      "brier": 0.19395,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
     },
     {
-      "game_id": "401909318",
+      "game_id": "401909329",
       "league": "nba",
-      "matchup": "Chicago Bulls @ Charlotte Hornets",
-      "predicted_winner": "Charlotte Hornets",
-      "actual_winner": "Chicago Bulls",
-      "correct": false,
-      "confidence": 0.5436,
-      "brier": 0.2955,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
-    },
-    {
-      "game_id": "401909319",
-      "league": "nba",
-      "matchup": "Cleveland Cavaliers @ New York Knicks",
-      "predicted_winner": "New York Knicks",
-      "actual_winner": "New York Knicks",
+      "matchup": "Brooklyn Nets @ Toronto Raptors",
+      "predicted_winner": "Toronto Raptors",
+      "actual_winner": "Toronto Raptors",
       "correct": true,
-      "confidence": 0.6468,
-      "brier": 0.12475,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
+      "confidence": 0.6193,
+      "brier": 0.14493,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
     },
     {
-      "game_id": "401909320",
+      "game_id": "401909330",
       "league": "nba",
-      "matchup": "Minnesota Timberwolves @ Oklahoma City Thunder",
+      "matchup": "Atlanta Hawks @ Boston Celtics",
+      "predicted_winner": "Boston Celtics",
+      "actual_winner": "Atlanta Hawks",
+      "correct": false,
+      "confidence": 0.7127,
+      "brier": 0.50794,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
+    },
+    {
+      "game_id": "401909331",
+      "league": "nba",
+      "matchup": "Memphis Grizzlies @ Minnesota Timberwolves",
       "predicted_winner": "Minnesota Timberwolves",
-      "actual_winner": "Minnesota Timberwolves",
-      "correct": true,
-      "confidence": 0.5021,
-      "brier": 0.2479,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
-    },
-    {
-      "game_id": "401909321",
-      "league": "nba",
-      "matchup": "LA Clippers @ Memphis Grizzlies",
-      "predicted_winner": "Memphis Grizzlies",
       "actual_winner": "Memphis Grizzlies",
-      "correct": true,
-      "confidence": 0.7884,
-      "brier": 0.04477,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
-    },
-    {
-      "game_id": "401909322",
-      "league": "nba",
-      "matchup": "Brooklyn Nets @ Milwaukee Bucks",
-      "predicted_winner": "Brooklyn Nets",
-      "actual_winner": "Brooklyn Nets",
-      "correct": true,
-      "confidence": 0.5623,
-      "brier": 0.19158,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
-    },
-    {
-      "game_id": "401873079",
-      "league": "nfl",
-      "matchup": "Green Bay Packers @ Los Angeles Rams",
-      "predicted_winner": "Los Angeles Rams",
-      "actual_winner": "Los Angeles Rams",
-      "correct": true,
-      "confidence": 0.6063,
-      "brier": 0.155,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
-    },
-    {
-      "game_id": "401909323",
-      "league": "nba",
-      "matchup": "Phoenix Suns @ Houston Rockets",
-      "predicted_winner": "Houston Rockets",
-      "actual_winner": "Houston Rockets",
-      "correct": true,
-      "confidence": 0.7007,
-      "brier": 0.08958,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
-    },
-    {
-      "game_id": "401909324",
-      "league": "nba",
-      "matchup": "Sacramento Kings @ Golden State Warriors",
-      "predicted_winner": "Golden State Warriors",
-      "actual_winner": "Golden State Warriors",
-      "correct": true,
-      "confidence": 0.8482,
-      "brier": 0.02304,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
-    },
-    {
-      "game_id": "401909325",
-      "league": "nba",
-      "matchup": "San Antonio Spurs @ Portland Trail Blazers",
-      "predicted_winner": "San Antonio Spurs",
-      "actual_winner": "Portland Trail Blazers",
       "correct": false,
-      "confidence": 0.5441,
-      "brier": 0.29604,
-      "captured_at": "2026-11-23T23:58:28.268950+00:00"
+      "confidence": 0.6688,
+      "brier": 0.44729,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
+    },
+    {
+      "game_id": "401909332",
+      "league": "nba",
+      "matchup": "Dallas Mavericks @ Phoenix Suns",
+      "predicted_winner": "Phoenix Suns",
+      "actual_winner": "Dallas Mavericks",
+      "correct": false,
+      "confidence": 0.5817,
+      "brier": 0.33837,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
+    },
+    {
+      "game_id": "401909333",
+      "league": "nba",
+      "matchup": "Los Angeles Lakers @ San Antonio Spurs",
+      "predicted_winner": "San Antonio Spurs",
+      "actual_winner": "San Antonio Spurs",
+      "correct": true,
+      "confidence": 0.6138,
+      "brier": 0.14915,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
+    },
+    {
+      "game_id": "401909334",
+      "league": "nba",
+      "matchup": "Denver Nuggets @ Utah Jazz",
+      "predicted_winner": "Denver Nuggets",
+      "actual_winner": "Denver Nuggets",
+      "correct": true,
+      "confidence": 0.6943,
+      "brier": 0.09345,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
+    },
+    {
+      "game_id": "401909335",
+      "league": "nba",
+      "matchup": "New Orleans Pelicans @ LA Clippers",
+      "predicted_winner": "LA Clippers",
+      "actual_winner": "New Orleans Pelicans",
+      "correct": false,
+      "confidence": 0.6704,
+      "brier": 0.44944,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
+    },
+    {
+      "game_id": "401909336",
+      "league": "nba",
+      "matchup": "Golden State Warriors @ Portland Trail Blazers",
+      "predicted_winner": "Portland Trail Blazers",
+      "actual_winner": "Portland Trail Blazers",
+      "correct": true,
+      "confidence": 0.6324,
+      "brier": 0.13513,
+      "captured_at": "2026-11-26T22:30:07.353359+00:00"
     }
   ]
 }

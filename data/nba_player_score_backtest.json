@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-25",
-  "generated_at": "2026-11-26T22:30:17.625746+00:00",
+  "date": "2026-11-27",
+  "generated_at": "2026-11-28T12:47:26.052873+00:00",
   "status": "retrospective_reconstructed_comparison_not_frozen_pregame_predictions",
-  "games_with_results": 9,
-  "paired_games": 9,
-  "baseline_margin_mae": 8.3,
-  "challenger_margin_mae": 8.718,
-  "baseline_total_mae": 15.311,
-  "challenger_total_mae": 15.311,
+  "games_with_results": 11,
+  "paired_games": 11,
+  "baseline_margin_mae": 9.655,
+  "challenger_margin_mae": 8.291,
+  "baseline_total_mae": 18.645,
+  "challenger_total_mae": 18.645,
   "limitations": [
     "Only game score history and player boxscore histories before tipoff enter features.",
     "No possession/pace or defensive efficiency inputs available; not a possession-based model.",
@@ -18,202 +18,246 @@
   ],
   "games": [
     {
-      "game_id": "401909317",
-      "matchup": "Miami Heat @ Philadelphia 76ers",
-      "actual_home": 111,
-      "actual_away": 104,
-      "actual_total": 215,
-      "actual_margin": 7,
-      "status": "shadow_challenger",
-      "reconstructed_baseline": {
-        "total": 239.5,
-        "margin": -1.1,
-        "total_absolute_error": 24.5,
-        "margin_absolute_error": 8.1
-      },
-      "player_aware_challenger": {
-        "total": 239.5,
-        "margin": -2.3,
-        "total_absolute_error": 24.5,
-        "margin_absolute_error": 9.3
-      },
-      "player_margin": -5.89
-    },
-    {
-      "game_id": "401909318",
-      "matchup": "Chicago Bulls @ Charlotte Hornets",
+      "game_id": "401909326",
+      "matchup": "Miami Heat @ New York Knicks",
       "actual_home": 105,
-      "actual_away": 107,
-      "actual_total": 212,
-      "actual_margin": -2,
+      "actual_away": 108,
+      "actual_total": 213,
+      "actual_margin": -3,
       "status": "shadow_challenger",
       "reconstructed_baseline": {
-        "total": 227.5,
-        "margin": -1.0,
-        "total_absolute_error": 15.5,
-        "margin_absolute_error": 1.0
+        "total": 229.3,
+        "margin": 1.0,
+        "total_absolute_error": 16.3,
+        "margin_absolute_error": 4.0
       },
       "player_aware_challenger": {
-        "total": 227.5,
-        "margin": -3.59,
-        "total_absolute_error": 15.5,
-        "margin_absolute_error": 1.59
+        "total": 229.3,
+        "margin": -1.68,
+        "total_absolute_error": 16.3,
+        "margin_absolute_error": 1.32
       },
-      "player_margin": -11.34
+      "player_margin": -9.7
     },
     {
-      "game_id": "401909319",
-      "matchup": "Cleveland Cavaliers @ New York Knicks",
-      "actual_home": 121,
-      "actual_away": 102,
-      "actual_total": 223,
-      "actual_margin": 19,
+      "game_id": "401909327",
+      "matchup": "Milwaukee Bucks @ Detroit Pistons",
+      "actual_home": 113,
+      "actual_away": 98,
+      "actual_total": 211,
+      "actual_margin": 15,
       "status": "shadow_challenger",
       "reconstructed_baseline": {
-        "total": 228.4,
-        "margin": 1.1,
-        "total_absolute_error": 5.4,
-        "margin_absolute_error": 17.9
+        "total": 226.9,
+        "margin": 6.2,
+        "total_absolute_error": 15.9,
+        "margin_absolute_error": 8.8
       },
       "player_aware_challenger": {
-        "total": 228.4,
-        "margin": -0.76,
-        "total_absolute_error": 5.4,
-        "margin_absolute_error": 19.76
+        "total": 226.9,
+        "margin": 6.43,
+        "total_absolute_error": 15.9,
+        "margin_absolute_error": 8.57
       },
-      "player_margin": -6.36
+      "player_margin": 7.13
     },
     {
-      "game_id": "401909320",
-      "matchup": "Minnesota Timberwolves @ Oklahoma City Thunder",
-      "actual_home": 106,
-      "actual_away": 113,
-      "actual_total": 219,
-      "actual_margin": -7,
+      "game_id": "401909328",
+      "matchup": "Philadelphia 76ers @ Indiana Pacers",
+      "actual_home": 87,
+      "actual_away": 111,
+      "actual_total": 198,
+      "actual_margin": -24,
       "status": "shadow_challenger",
       "reconstructed_baseline": {
-        "total": 228.2,
-        "margin": -2.4,
-        "total_absolute_error": 9.2,
-        "margin_absolute_error": 4.6
-      },
-      "player_aware_challenger": {
-        "total": 228.2,
-        "margin": -2.77,
-        "total_absolute_error": 9.2,
-        "margin_absolute_error": 4.23
-      },
-      "player_margin": -3.88
-    },
-    {
-      "game_id": "401909321",
-      "matchup": "LA Clippers @ Memphis Grizzlies",
-      "actual_home": 115,
-      "actual_away": 97,
-      "actual_total": 212,
-      "actual_margin": 18,
-      "status": "shadow_challenger",
-      "reconstructed_baseline": {
-        "total": 230.0,
-        "margin": 8.3,
-        "total_absolute_error": 18.0,
-        "margin_absolute_error": 9.7
-      },
-      "player_aware_challenger": {
-        "total": 230.0,
-        "margin": 8.99,
-        "total_absolute_error": 18.0,
-        "margin_absolute_error": 9.01
-      },
-      "player_margin": 11.05
-    },
-    {
-      "game_id": "401909322",
-      "matchup": "Brooklyn Nets @ Milwaukee Bucks",
-      "actual_home": 97,
-      "actual_away": 104,
-      "actual_total": 201,
-      "actual_margin": -7,
-      "status": "shadow_challenger",
-      "reconstructed_baseline": {
-        "total": 234.5,
+        "total": 234.7,
         "margin": -0.0,
-        "total_absolute_error": 33.5,
-        "margin_absolute_error": 7.0
+        "total_absolute_error": 36.7,
+        "margin_absolute_error": 24.0
       },
       "player_aware_challenger": {
-        "total": 234.5,
-        "margin": -2.68,
-        "total_absolute_error": 33.5,
-        "margin_absolute_error": 4.32
+        "total": 234.7,
+        "margin": -1.2,
+        "total_absolute_error": 36.7,
+        "margin_absolute_error": 22.8
       },
-      "player_margin": -10.71
+      "player_margin": -4.78
     },
     {
-      "game_id": "401909323",
-      "matchup": "Phoenix Suns @ Houston Rockets",
+      "game_id": "401909329",
+      "matchup": "Brooklyn Nets @ Toronto Raptors",
+      "actual_home": 124,
+      "actual_away": 100,
+      "actual_total": 224,
+      "actual_margin": 24,
+      "status": "shadow_challenger",
+      "reconstructed_baseline": {
+        "total": 229.7,
+        "margin": 4.0,
+        "total_absolute_error": 5.7,
+        "margin_absolute_error": 20.0
+      },
+      "player_aware_challenger": {
+        "total": 229.7,
+        "margin": 4.59,
+        "total_absolute_error": 5.7,
+        "margin_absolute_error": 19.41
+      },
+      "player_margin": 6.37
+    },
+    {
+      "game_id": "401909330",
+      "matchup": "Atlanta Hawks @ Boston Celtics",
+      "actual_home": 86,
+      "actual_away": 87,
+      "actual_total": 173,
+      "actual_margin": -1,
+      "status": "shadow_challenger",
+      "reconstructed_baseline": {
+        "total": 224.1,
+        "margin": 4.4,
+        "total_absolute_error": 51.1,
+        "margin_absolute_error": 5.4
+      },
+      "player_aware_challenger": {
+        "total": 224.1,
+        "margin": 2.41,
+        "total_absolute_error": 51.1,
+        "margin_absolute_error": 3.41
+      },
+      "player_margin": -3.57
+    },
+    {
+      "game_id": "401909331",
+      "matchup": "Memphis Grizzlies @ Minnesota Timberwolves",
+      "actual_home": 109,
+      "actual_away": 114,
+      "actual_total": 223,
+      "actual_margin": -5,
+      "status": "shadow_challenger",
+      "reconstructed_baseline": {
+        "total": 227.5,
+        "margin": 1.3,
+        "total_absolute_error": 4.5,
+        "margin_absolute_error": 6.3
+      },
+      "player_aware_challenger": {
+        "total": 227.5,
+        "margin": -0.46,
+        "total_absolute_error": 4.5,
+        "margin_absolute_error": 4.54
+      },
+      "player_margin": -5.76
+    },
+    {
+      "game_id": "401909332",
+      "matchup": "Dallas Mavericks @ Phoenix Suns",
+      "actual_home": 109,
+      "actual_away": 113,
+      "actual_total": 222,
+      "actual_margin": -4,
+      "status": "shadow_challenger",
+      "reconstructed_baseline": {
+        "total": 228.9,
+        "margin": 1.6,
+        "total_absolute_error": 6.9,
+        "margin_absolute_error": 5.6
+      },
+      "player_aware_challenger": {
+        "total": 228.9,
+        "margin": 1.33,
+        "total_absolute_error": 6.9,
+        "margin_absolute_error": 5.33
+      },
+      "player_margin": 0.52
+    },
+    {
+      "game_id": "401909333",
+      "matchup": "Los Angeles Lakers @ San Antonio Spurs",
+      "actual_home": 99,
+      "actual_away": 96,
+      "actual_total": 195,
+      "actual_margin": 3,
+      "status": "shadow_challenger",
+      "reconstructed_baseline": {
+        "total": 227.0,
+        "margin": 5.0,
+        "total_absolute_error": 32.0,
+        "margin_absolute_error": 2.0
+      },
+      "player_aware_challenger": {
+        "total": 227.0,
+        "margin": 3.76,
+        "total_absolute_error": 32.0,
+        "margin_absolute_error": 0.76
+      },
+      "player_margin": 0.03
+    },
+    {
+      "game_id": "401909334",
+      "matchup": "Denver Nuggets @ Utah Jazz",
+      "actual_home": 107,
+      "actual_away": 120,
+      "actual_total": 227,
+      "actual_margin": -13,
+      "status": "shadow_challenger",
+      "reconstructed_baseline": {
+        "total": 230.9,
+        "margin": -2.1,
+        "total_absolute_error": 3.9,
+        "margin_absolute_error": 10.9
+      },
+      "player_aware_challenger": {
+        "total": 230.9,
+        "margin": -3.9,
+        "total_absolute_error": 3.9,
+        "margin_absolute_error": 9.1
+      },
+      "player_margin": -9.28
+    },
+    {
+      "game_id": "401909335",
+      "matchup": "New Orleans Pelicans @ LA Clippers",
+      "actual_home": 104,
+      "actual_away": 105,
+      "actual_total": 209,
+      "actual_margin": -1,
+      "status": "shadow_challenger",
+      "reconstructed_baseline": {
+        "total": 227.8,
+        "margin": 1.4,
+        "total_absolute_error": 18.8,
+        "margin_absolute_error": 2.4
+      },
+      "player_aware_challenger": {
+        "total": 227.8,
+        "margin": -0.22,
+        "total_absolute_error": 18.8,
+        "margin_absolute_error": 0.78
+      },
+      "player_margin": -5.09
+    },
+    {
+      "game_id": "401909336",
+      "matchup": "Golden State Warriors @ Portland Trail Blazers",
       "actual_home": 116,
-      "actual_away": 104,
-      "actual_total": 220,
-      "actual_margin": 12,
+      "actual_away": 94,
+      "actual_total": 210,
+      "actual_margin": 22,
       "status": "shadow_challenger",
       "reconstructed_baseline": {
-        "total": 232.2,
-        "margin": 4.2,
-        "total_absolute_error": 12.2,
-        "margin_absolute_error": 7.8
+        "total": 223.3,
+        "margin": 5.2,
+        "total_absolute_error": 13.3,
+        "margin_absolute_error": 16.8
       },
       "player_aware_challenger": {
-        "total": 232.2,
-        "margin": 4.17,
-        "total_absolute_error": 12.2,
-        "margin_absolute_error": 7.83
-      },
-      "player_margin": 4.08
-    },
-    {
-      "game_id": "401909324",
-      "matchup": "Sacramento Kings @ Golden State Warriors",
-      "actual_home": 129,
-      "actual_away": 110,
-      "actual_total": 239,
-      "actual_margin": 19,
-      "status": "shadow_challenger",
-      "reconstructed_baseline": {
-        "total": 222.0,
-        "margin": 7.1,
-        "total_absolute_error": 17.0,
-        "margin_absolute_error": 11.9
-      },
-      "player_aware_challenger": {
-        "total": 222.0,
-        "margin": 3.82,
-        "total_absolute_error": 17.0,
+        "total": 223.3,
+        "margin": 6.82,
+        "total_absolute_error": 13.3,
         "margin_absolute_error": 15.18
       },
-      "player_margin": -6.01
-    },
-    {
-      "game_id": "401909325",
-      "matchup": "San Antonio Spurs @ Portland Trail Blazers",
-      "actual_home": 116,
-      "actual_away": 111,
-      "actual_total": 227,
-      "actual_margin": 5,
-      "status": "shadow_challenger",
-      "reconstructed_baseline": {
-        "total": 224.5,
-        "margin": -1.7,
-        "total_absolute_error": 2.5,
-        "margin_absolute_error": 6.7
-      },
-      "player_aware_challenger": {
-        "total": 224.5,
-        "margin": -2.24,
-        "total_absolute_error": 2.5,
-        "margin_absolute_error": 7.24
-      },
-      "player_margin": -3.84
+      "player_margin": 11.7
     }
   ]
 }

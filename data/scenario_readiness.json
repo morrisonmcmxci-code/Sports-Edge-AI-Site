@@ -1,454 +1,8 @@
 {
-  "generated_at": "2026-11-26T22:30:16.572543+00:00",
+  "generated_at": "2026-11-28T12:47:24.785192+00:00",
   "status": "shadow_scenario_readiness_no_fabricated_features",
-  "games_audited": 38,
+  "games_audited": 45,
   "scenarios": [
-    {
-      "game_id": "401873082",
-      "league": "nfl",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "offensive_plays",
-        "opponent_plays_allowed",
-        "drives",
-        "points_per_drive",
-        "snap_share",
-        "weather"
-      ],
-      "missing_features": [
-        "offensive_plays",
-        "opponent_plays_allowed",
-        "drives",
-        "points_per_drive",
-        "snap_share",
-        "weather"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401873083",
-      "league": "nfl",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "offensive_plays",
-        "opponent_plays_allowed",
-        "drives",
-        "points_per_drive",
-        "snap_share",
-        "weather"
-      ],
-      "missing_features": [
-        "offensive_plays",
-        "opponent_plays_allowed",
-        "drives",
-        "points_per_drive",
-        "snap_share",
-        "weather"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909326",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909327",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909328",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909329",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909330",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909331",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909332",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909333",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909334",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909335",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
-    {
-      "game_id": "401909336",
-      "league": "nba",
-      "status": "inputs_pending",
-      "required_verified_inputs": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "missing_features": [
-        "team_possessions",
-        "offensive_rating",
-        "opponent_defensive_rating",
-        "verified_rotation_minutes",
-        "historical_injury_snapshots"
-      ],
-      "simulation_status": "not_run_without_validated_score_distribution",
-      "confidence": {
-        "status": "incomplete",
-        "missing_features": [
-          "home_projected_points",
-          "away_projected_points"
-        ],
-        "as_of": null,
-        "tipoff": null,
-        "injury_snapshot_at": null,
-        "market_snapshot_at": null,
-        "validated_win_probability": null,
-        "confidence_score": null,
-        "note": "A confidence percentage is withheld until chronologically calibrated."
-      }
-    },
     {
       "game_id": "401910046",
       "league": "nba",
@@ -1252,6 +806,278 @@
       }
     },
     {
+      "game_id": "401910059",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401910060",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401910061",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401910062",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401910063",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401910064",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401910065",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401910066",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
       "game_id": "401873094",
       "league": "nfl",
       "status": "inputs_pending",
@@ -1288,7 +1114,437 @@
       }
     },
     {
+      "game_id": "401910067",
+      "league": "nba",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "missing_features": [
+        "team_possessions",
+        "offensive_rating",
+        "opponent_defensive_rating",
+        "verified_rotation_minutes",
+        "historical_injury_snapshots"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
       "game_id": "401873096",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873095",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873097",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873098",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873099",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873100",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873101",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873102",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873103",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873104",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873105",
+      "league": "nfl",
+      "status": "inputs_pending",
+      "required_verified_inputs": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "missing_features": [
+        "offensive_plays",
+        "opponent_plays_allowed",
+        "drives",
+        "points_per_drive",
+        "snap_share",
+        "weather"
+      ],
+      "simulation_status": "not_run_without_validated_score_distribution",
+      "confidence": {
+        "status": "incomplete",
+        "missing_features": [
+          "home_projected_points",
+          "away_projected_points"
+        ],
+        "as_of": null,
+        "tipoff": null,
+        "injury_snapshot_at": null,
+        "market_snapshot_at": null,
+        "validated_win_probability": null,
+        "confidence_score": null,
+        "note": "A confidence percentage is withheld until chronologically calibrated."
+      }
+    },
+    {
+      "game_id": "401873106",
       "league": "nfl",
       "status": "inputs_pending",
       "required_verified_inputs": [

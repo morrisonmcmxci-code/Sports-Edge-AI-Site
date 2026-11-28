@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-26T22:32:54.388135+00:00",
+  "generated_at": "2026-11-28T12:50:22.158328+00:00",
   "status": "diagnostics_not_causal_attribution",
   "roster": {
     "players": {
-      "nba": 530,
-      "nfl": 2561
+      "nba": 531,
+      "nfl": 2563
     },
     "missing_boxscore_counts": {
       "nba": 24,
-      "nfl": 524
+      "nfl": 520
     },
     "multiple_team_assignments": [],
     "latest_boxscore_team_discrepancies": [
@@ -527,15 +527,6 @@
       },
       {
         "league": "nfl",
-        "player_id": "4361939",
-        "player": "Andre Cisco",
-        "roster_team_id": "8",
-        "last_boxscore_team_id": "20",
-        "last_boxscore_date": "2026-11-01T18:00:00+00:00",
-        "reason_unverified": "trade_or_stale_roster_or_historical_team"
-      },
-      {
-        "league": "nfl",
         "player_id": "4567219",
         "player": "Owen Pappoe",
         "roster_team_id": "8",
@@ -797,6 +788,15 @@
       },
       {
         "league": "nfl",
+        "player_id": "3886812",
+        "player": "Jake Browning",
+        "roster_team_id": "24",
+        "last_boxscore_team_id": "27",
+        "last_boxscore_date": "2026-08-28T23:30:00+00:00",
+        "reason_unverified": "trade_or_stale_roster_or_historical_team"
+      },
+      {
+        "league": "nfl",
         "player_id": "4429811",
         "player": "Patrick Herbert",
         "roster_team_id": "24",
@@ -820,15 +820,6 @@
         "roster_team_id": "24",
         "last_boxscore_team_id": "26",
         "last_boxscore_date": "2026-10-26T00:20:00+00:00",
-        "reason_unverified": "trade_or_stale_roster_or_historical_team"
-      },
-      {
-        "league": "nfl",
-        "player_id": "3886812",
-        "player": "Jake Browning",
-        "roster_team_id": "24",
-        "last_boxscore_team_id": "27",
-        "last_boxscore_date": "2026-08-28T23:30:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
       {
@@ -1382,6 +1373,15 @@
       },
       {
         "league": "nfl",
+        "player_id": "4258209",
+        "player": "Ambry Thomas",
+        "roster_team_id": "28",
+        "last_boxscore_team_id": "21",
+        "last_boxscore_date": "2026-08-29T00:00:00+00:00",
+        "reason_unverified": "trade_or_stale_roster_or_historical_team"
+      },
+      {
+        "league": "nfl",
         "player_id": "4361100",
         "player": "Jack Westover",
         "roster_team_id": "28",
@@ -1595,106 +1595,106 @@
     ]
   },
   "frozen_accuracy": {
-    "graded": 5850,
-    "pending": 10708,
+    "graded": 7972,
+    "pending": 11825,
     "by_market_model": [
       {
         "league": "nba",
         "market": "player_assists",
         "model": "baseline",
-        "graded": 666,
-        "mae": 1.371
+        "graded": 886,
+        "mae": 1.4
       },
       {
         "league": "nba",
         "market": "player_assists",
         "model": "hybrid",
-        "graded": 304,
-        "mae": 1.386
+        "graded": 524,
+        "mae": 1.428
       },
       {
         "league": "nba",
         "market": "player_assists",
         "model": "minutes_adjusted",
-        "graded": 666,
-        "mae": 1.371
+        "graded": 886,
+        "mae": 1.4
       },
       {
         "league": "nba",
         "market": "player_points",
         "model": "baseline",
-        "graded": 666,
-        "mae": 4.868
+        "graded": 886,
+        "mae": 4.683
       },
       {
         "league": "nba",
         "market": "player_points",
         "model": "hybrid",
-        "graded": 304,
-        "mae": 4.707
+        "graded": 524,
+        "mae": 4.47
       },
       {
         "league": "nba",
         "market": "player_points",
         "model": "minutes_adjusted",
-        "graded": 666,
-        "mae": 4.877
+        "graded": 886,
+        "mae": 4.701
       },
       {
         "league": "nba",
         "market": "player_rebounds",
         "model": "baseline",
-        "graded": 666,
-        "mae": 1.893
+        "graded": 886,
+        "mae": 1.882
       },
       {
         "league": "nba",
         "market": "player_rebounds",
         "model": "hybrid",
-        "graded": 304,
-        "mae": 1.851
+        "graded": 524,
+        "mae": 1.852
       },
       {
         "league": "nba",
         "market": "player_rebounds",
         "model": "minutes_adjusted",
-        "graded": 666,
-        "mae": 1.894
+        "graded": 886,
+        "mae": 1.886
       },
       {
         "league": "nfl",
         "market": "player_pass_tds",
         "model": "baseline",
-        "graded": 48,
-        "mae": 1.091
+        "graded": 54,
+        "mae": 1.099
       },
       {
         "league": "nfl",
         "market": "player_pass_yds",
         "model": "baseline",
-        "graded": 48,
-        "mae": 62.991
+        "graded": 54,
+        "mae": 64.651
       },
       {
         "league": "nfl",
         "market": "player_reception_yds",
         "model": "baseline",
-        "graded": 350,
-        "mae": 20.81
+        "graded": 404,
+        "mae": 20.865
       },
       {
         "league": "nfl",
         "market": "player_receptions",
         "model": "baseline",
-        "graded": 350,
-        "mae": 1.525
+        "graded": 404,
+        "mae": 1.537
       },
       {
         "league": "nfl",
         "market": "player_rush_yds",
         "model": "baseline",
-        "graded": 146,
-        "mae": 20.228
+        "graded": 168,
+        "mae": 20.2
       }
     ]
   },

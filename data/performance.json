@@ -2,8 +2,8 @@
   "status": "prospective_research",
   "by_league": {
     "nba": {
-      "tracked": 118,
-      "pending": 13,
+      "tracked": 127,
+      "pending": 22,
       "pushes": 0,
       "graded": 105,
       "correct": 63,
@@ -11,8 +11,8 @@
       "brier": 0.2355
     },
     "nfl": {
-      "tracked": 44,
-      "pending": 12,
+      "tracked": 55,
+      "pending": 23,
       "pushes": 0,
       "graded": 32,
       "correct": 20,

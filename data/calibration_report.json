@@ -3,10 +3,10 @@
   "min_samples_to_evaluate": 100,
   "by_league": {
     "nba": {
-      "graded": 94,
-      "status": "insufficient_data",
-      "brier": 0.23246,
-      "log_loss": 0.65857,
+      "graded": 105,
+      "status": "evaluation_ready",
+      "brier": 0.23553,
+      "log_loss": 0.66449,
       "calibration_bins": [
         {
           "range": "10-20%",
@@ -22,39 +22,39 @@
         },
         {
           "range": "30-40%",
-          "count": 12,
-          "predicted_home_win_rate": 0.3397,
-          "observed_home_win_rate": 0.25
+          "count": 13,
+          "predicted_home_win_rate": 0.3371,
+          "observed_home_win_rate": 0.2308
         },
         {
           "range": "40-50%",
-          "count": 17,
-          "predicted_home_win_rate": 0.4437,
-          "observed_home_win_rate": 0.4706
+          "count": 18,
+          "predicted_home_win_rate": 0.4435,
+          "observed_home_win_rate": 0.4444
         },
         {
           "range": "50-60%",
-          "count": 15,
-          "predicted_home_win_rate": 0.5537,
-          "observed_home_win_rate": 0.4
+          "count": 16,
+          "predicted_home_win_rate": 0.5554,
+          "observed_home_win_rate": 0.375
         },
         {
           "range": "60-70%",
-          "count": 10,
-          "predicted_home_win_rate": 0.6525,
-          "observed_home_win_rate": 0.4
+          "count": 16,
+          "predicted_home_win_rate": 0.6473,
+          "observed_home_win_rate": 0.4375
         },
         {
           "range": "70-80%",
-          "count": 13,
-          "predicted_home_win_rate": 0.7373,
-          "observed_home_win_rate": 0.6923
+          "count": 14,
+          "predicted_home_win_rate": 0.7355,
+          "observed_home_win_rate": 0.6429
         },
         {
           "range": "80-90%",
-          "count": 11,
-          "predicted_home_win_rate": 0.8538,
-          "observed_home_win_rate": 0.7273
+          "count": 12,
+          "predicted_home_win_rate": 0.8526,
+          "observed_home_win_rate": 0.75
         },
         {
           "range": "90-100%",
@@ -66,24 +66,24 @@
       "auto_retraining_enabled": false,
       "paired_player_shadow_comparison": {
         "status": "insufficient_paired_games",
-        "graded": 65,
+        "graded": 76,
         "minimum_paired_games": 100,
         "live_model": {
-          "brier": 0.22964,
-          "log_loss": 0.6563
+          "brier": 0.23428,
+          "log_loss": 0.66481
         },
         "player_shadow": {
-          "brier": 0.23151,
-          "log_loss": 0.65384
+          "brier": 0.22241,
+          "log_loss": 0.63527
         },
         "winner_not_selected": true
       }
     },
     "nfl": {
-      "graded": 29,
+      "graded": 32,
       "status": "insufficient_data",
-      "brier": 0.19773,
-      "log_loss": 0.58149,
+      "brier": 0.20149,
+      "log_loss": 0.58931,
       "calibration_bins": [
         {
           "range": "20-30%",
@@ -99,21 +99,21 @@
         },
         {
           "range": "40-50%",
-          "count": 7,
-          "predicted_home_win_rate": 0.4471,
-          "observed_home_win_rate": 0.5714
+          "count": 8,
+          "predicted_home_win_rate": 0.4514,
+          "observed_home_win_rate": 0.625
         },
         {
           "range": "50-60%",
-          "count": 6,
-          "predicted_home_win_rate": 0.5572,
-          "observed_home_win_rate": 0.3333
+          "count": 7,
+          "predicted_home_win_rate": 0.5619,
+          "observed_home_win_rate": 0.2857
         },
         {
           "range": "60-70%",
-          "count": 8,
-          "predicted_home_win_rate": 0.6348,
-          "observed_home_win_rate": 0.875
+          "count": 9,
+          "predicted_home_win_rate": 0.6408,
+          "observed_home_win_rate": 0.8889
         },
         {
           "range": "70-80%",
