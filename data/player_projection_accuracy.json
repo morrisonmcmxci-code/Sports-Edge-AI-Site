@@ -1,179 +1,124 @@
 {
-  "generated_at": "2026-11-28T13:57:53.354982+00:00",
+  "generated_at": "2026-11-29T14:35:32.383196+00:00",
   "status": "frozen_pregame_projections_no_sportsbook_required",
   "windows": {
     "yesterday": {
       "by_market": {
         "nba|player_assists": {
           "baseline": {
-            "frozen": 324,
-            "graded": 220,
-            "pending": 104,
-            "mae": 1.485,
-            "within_2": 0.75,
-            "within_5": 0.9773,
-            "mean_signed_error": 0.186
+            "frozen": 149,
+            "graded": 103,
+            "pending": 46,
+            "mae": 1.4,
+            "within_2": 0.7961,
+            "within_5": 0.9612,
+            "mean_signed_error": -0.439
           },
           "hybrid": {
-            "frozen": 323,
-            "graded": 220,
-            "pending": 103,
-            "mae": 1.487,
-            "within_2": 0.7455,
-            "within_5": 0.9773,
-            "mean_signed_error": 0.196
+            "frozen": 148,
+            "graded": 102,
+            "pending": 46,
+            "mae": 1.406,
+            "within_2": 0.7843,
+            "within_5": 0.9608,
+            "mean_signed_error": -0.44
           },
           "minutes_adjusted": {
-            "frozen": 323,
-            "graded": 220,
-            "pending": 103,
-            "mae": 1.488,
-            "within_2": 0.7364,
-            "within_5": 0.9773,
-            "mean_signed_error": 0.205
+            "frozen": 148,
+            "graded": 102,
+            "pending": 46,
+            "mae": 1.398,
+            "within_2": 0.7843,
+            "within_5": 0.9608,
+            "mean_signed_error": -0.438
           }
         },
         "nba|player_points": {
           "baseline": {
-            "frozen": 324,
-            "graded": 220,
-            "pending": 104,
-            "mae": 4.123,
-            "within_2": 0.3182,
-            "within_5": 0.6636,
-            "mean_signed_error": 0.695
+            "frozen": 149,
+            "graded": 103,
+            "pending": 46,
+            "mae": 4.728,
+            "within_2": 0.2621,
+            "within_5": 0.6117,
+            "mean_signed_error": -1.16
           },
           "hybrid": {
-            "frozen": 323,
-            "graded": 220,
-            "pending": 103,
-            "mae": 4.143,
-            "within_2": 0.3136,
-            "within_5": 0.6591,
-            "mean_signed_error": 0.737
+            "frozen": 148,
+            "graded": 102,
+            "pending": 46,
+            "mae": 4.733,
+            "within_2": 0.2549,
+            "within_5": 0.6078,
+            "mean_signed_error": -1.142
           },
           "minutes_adjusted": {
-            "frozen": 323,
-            "graded": 220,
-            "pending": 103,
-            "mae": 4.167,
-            "within_2": 0.3091,
-            "within_5": 0.65,
-            "mean_signed_error": 0.779
+            "frozen": 148,
+            "graded": 102,
+            "pending": 46,
+            "mae": 4.704,
+            "within_2": 0.2647,
+            "within_5": 0.6078,
+            "mean_signed_error": -1.124
           }
         },
         "nba|player_rebounds": {
           "baseline": {
-            "frozen": 324,
-            "graded": 220,
-            "pending": 104,
-            "mae": 1.85,
-            "within_2": 0.6364,
-            "within_5": 0.9409,
-            "mean_signed_error": -0.078
+            "frozen": 149,
+            "graded": 103,
+            "pending": 46,
+            "mae": 1.873,
+            "within_2": 0.6505,
+            "within_5": 0.9417,
+            "mean_signed_error": -0.239
           },
           "hybrid": {
-            "frozen": 323,
-            "graded": 220,
-            "pending": 103,
-            "mae": 1.853,
-            "within_2": 0.6364,
-            "within_5": 0.9409,
-            "mean_signed_error": -0.061
+            "frozen": 148,
+            "graded": 102,
+            "pending": 46,
+            "mae": 1.87,
+            "within_2": 0.6569,
+            "within_5": 0.9608,
+            "mean_signed_error": -0.229
           },
           "minutes_adjusted": {
-            "frozen": 323,
-            "graded": 220,
-            "pending": 103,
-            "mae": 1.859,
-            "within_2": 0.6409,
-            "within_5": 0.9455,
-            "mean_signed_error": -0.045
-          }
-        },
-        "nfl|player_pass_tds": {
-          "baseline": {
-            "frozen": 2,
-            "graded": 1,
-            "pending": 1,
-            "mae": 1.2,
-            "within_2": 1.0,
-            "within_5": 1.0,
-            "mean_signed_error": 1.2
-          }
-        },
-        "nfl|player_pass_yds": {
-          "baseline": {
-            "frozen": 2,
-            "graded": 1,
-            "pending": 1,
-            "mae": 28.99,
-            "within_2": 0.0,
-            "within_5": 0.0,
-            "mean_signed_error": 28.99
-          }
-        },
-        "nfl|player_reception_yds": {
-          "baseline": {
-            "frozen": 22,
-            "graded": 14,
-            "pending": 8,
-            "mae": 15.676,
-            "within_2": 0.0714,
-            "within_5": 0.0714,
-            "mean_signed_error": 5.089
-          }
-        },
-        "nfl|player_receptions": {
-          "baseline": {
-            "frozen": 22,
-            "graded": 14,
-            "pending": 8,
-            "mae": 1.836,
-            "within_2": 0.7143,
-            "within_5": 1.0,
-            "mean_signed_error": 0.506
-          }
-        },
-        "nfl|player_rush_yds": {
-          "baseline": {
-            "frozen": 12,
-            "graded": 6,
-            "pending": 6,
-            "mae": 19.445,
-            "within_2": 0.0,
-            "within_5": 0.1667,
-            "mean_signed_error": 4.575
+            "frozen": 148,
+            "graded": 102,
+            "pending": 46,
+            "mae": 1.86,
+            "within_2": 0.6667,
+            "within_5": 0.9608,
+            "mean_signed_error": -0.226
           }
         }
       },
       "by_model": {
         "baseline": {
-          "frozen": 1032,
-          "graded": 696,
-          "pending": 336,
-          "mae": 2.921,
-          "within_2": 0.556,
-          "within_5": 0.8405,
-          "mean_signed_error": 0.449
+          "frozen": 447,
+          "graded": 309,
+          "pending": 138,
+          "mae": 2.667,
+          "within_2": 0.5696,
+          "within_5": 0.8382,
+          "mean_signed_error": -0.613
         },
         "hybrid": {
-          "frozen": 969,
-          "graded": 660,
-          "pending": 309,
-          "mae": 2.494,
-          "within_2": 0.5652,
-          "within_5": 0.8591,
-          "mean_signed_error": 0.291
+          "frozen": 444,
+          "graded": 306,
+          "pending": 138,
+          "mae": 2.67,
+          "within_2": 0.5654,
+          "within_5": 0.8431,
+          "mean_signed_error": -0.604
         },
         "minutes_adjusted": {
-          "frozen": 969,
-          "graded": 660,
-          "pending": 309,
-          "mae": 2.505,
-          "within_2": 0.5621,
-          "within_5": 0.8576,
-          "mean_signed_error": 0.313
+          "frozen": 444,
+          "graded": 306,
+          "pending": 138,
+          "mae": 2.654,
+          "within_2": 0.5719,
+          "within_5": 0.8431,
+          "mean_signed_error": -0.596
         }
       }
     },
@@ -181,96 +126,96 @@
       "by_market": {
         "nba|player_assists": {
           "baseline": {
-            "frozen": 894,
-            "graded": 524,
-            "pending": 370,
-            "mae": 1.426,
-            "within_2": 0.771,
-            "within_5": 0.9752,
-            "mean_signed_error": -0.006
+            "frozen": 1185,
+            "graded": 627,
+            "pending": 558,
+            "mae": 1.422,
+            "within_2": 0.7751,
+            "within_5": 0.9729,
+            "mean_signed_error": -0.077
           },
           "hybrid": {
-            "frozen": 891,
-            "graded": 524,
-            "pending": 367,
-            "mae": 1.428,
-            "within_2": 0.7672,
-            "within_5": 0.9752,
-            "mean_signed_error": 0.002
+            "frozen": 1181,
+            "graded": 626,
+            "pending": 555,
+            "mae": 1.424,
+            "within_2": 0.77,
+            "within_5": 0.9728,
+            "mean_signed_error": -0.07
           },
           "minutes_adjusted": {
-            "frozen": 891,
-            "graded": 524,
-            "pending": 367,
-            "mae": 1.43,
-            "within_2": 0.7634,
-            "within_5": 0.9752,
-            "mean_signed_error": 0.01
+            "frozen": 1181,
+            "graded": 626,
+            "pending": 555,
+            "mae": 1.425,
+            "within_2": 0.7668,
+            "within_5": 0.9728,
+            "mean_signed_error": -0.063
           }
         },
         "nba|player_points": {
           "baseline": {
-            "frozen": 894,
-            "graded": 524,
-            "pending": 370,
-            "mae": 4.46,
-            "within_2": 0.2901,
-            "within_5": 0.6584,
-            "mean_signed_error": 0.203
+            "frozen": 1185,
+            "graded": 627,
+            "pending": 558,
+            "mae": 4.504,
+            "within_2": 0.2855,
+            "within_5": 0.6507,
+            "mean_signed_error": -0.021
           },
           "hybrid": {
-            "frozen": 891,
-            "graded": 524,
-            "pending": 367,
-            "mae": 4.47,
-            "within_2": 0.2863,
-            "within_5": 0.6508,
-            "mean_signed_error": 0.24
+            "frozen": 1181,
+            "graded": 626,
+            "pending": 555,
+            "mae": 4.513,
+            "within_2": 0.2812,
+            "within_5": 0.6438,
+            "mean_signed_error": 0.015
           },
           "minutes_adjusted": {
-            "frozen": 891,
-            "graded": 524,
-            "pending": 367,
-            "mae": 4.487,
-            "within_2": 0.2824,
-            "within_5": 0.645,
-            "mean_signed_error": 0.277
+            "frozen": 1181,
+            "graded": 626,
+            "pending": 555,
+            "mae": 4.522,
+            "within_2": 0.2796,
+            "within_5": 0.639,
+            "mean_signed_error": 0.048
           }
         },
         "nba|player_rebounds": {
           "baseline": {
-            "frozen": 894,
-            "graded": 524,
-            "pending": 370,
-            "mae": 1.85,
-            "within_2": 0.6469,
-            "within_5": 0.9485,
-            "mean_signed_error": -0.076
+            "frozen": 1185,
+            "graded": 627,
+            "pending": 558,
+            "mae": 1.853,
+            "within_2": 0.6475,
+            "within_5": 0.9474,
+            "mean_signed_error": -0.102
           },
           "hybrid": {
-            "frozen": 891,
-            "graded": 524,
-            "pending": 367,
-            "mae": 1.852,
-            "within_2": 0.645,
-            "within_5": 0.9466,
-            "mean_signed_error": -0.061
+            "frozen": 1181,
+            "graded": 626,
+            "pending": 555,
+            "mae": 1.855,
+            "within_2": 0.647,
+            "within_5": 0.9489,
+            "mean_signed_error": -0.088
           },
           "minutes_adjusted": {
-            "frozen": 891,
-            "graded": 524,
-            "pending": 367,
+            "frozen": 1181,
+            "graded": 626,
+            "pending": 555,
             "mae": 1.857,
-            "within_2": 0.6393,
-            "within_5": 0.9466,
-            "mean_signed_error": -0.045
+            "within_2": 0.6438,
+            "within_5": 0.9489,
+            "mean_signed_error": -0.075
           }
         },
         "nfl|player_pass_tds": {
           "baseline": {
-            "frozen": 40,
+            "frozen": 65,
             "graded": 30,
-            "pending": 10,
+            "pending": 35,
             "mae": 1.044,
             "within_2": 0.9333,
             "within_5": 1.0,
@@ -279,9 +224,9 @@
         },
         "nfl|player_pass_yds": {
           "baseline": {
-            "frozen": 40,
+            "frozen": 65,
             "graded": 30,
-            "pending": 10,
+            "pending": 35,
             "mae": 54.546,
             "within_2": 0.0,
             "within_5": 0.0667,
@@ -290,9 +235,9 @@
         },
         "nfl|player_reception_yds": {
           "baseline": {
-            "frozen": 315,
+            "frozen": 506,
             "graded": 233,
-            "pending": 82,
+            "pending": 273,
             "mae": 19.738,
             "within_2": 0.0558,
             "within_5": 0.1803,
@@ -301,9 +246,9 @@
         },
         "nfl|player_receptions": {
           "baseline": {
-            "frozen": 315,
+            "frozen": 506,
             "graded": 233,
-            "pending": 82,
+            "pending": 273,
             "mae": 1.498,
             "within_2": 0.7082,
             "within_5": 0.9828,
@@ -312,9 +257,9 @@
         },
         "nfl|player_rush_yds": {
           "baseline": {
-            "frozen": 137,
+            "frozen": 217,
             "graded": 94,
-            "pending": 43,
+            "pending": 123,
             "mae": 19.838,
             "within_2": 0.0532,
             "within_5": 0.2128,
@@ -324,31 +269,31 @@
       },
       "by_model": {
         "baseline": {
-          "frozen": 3529,
-          "graded": 2192,
-          "pending": 1337,
-          "mae": 5.718,
-          "within_2": 0.5046,
-          "within_5": 0.7646,
-          "mean_signed_error": 0.183
+          "frozen": 4914,
+          "graded": 2501,
+          "pending": 2413,
+          "mae": 5.341,
+          "within_2": 0.5126,
+          "within_5": 0.7737,
+          "mean_signed_error": 0.085
         },
         "hybrid": {
-          "frozen": 2673,
-          "graded": 1572,
-          "pending": 1101,
-          "mae": 2.583,
-          "within_2": 0.5662,
-          "within_5": 0.8575,
-          "mean_signed_error": 0.061
+          "frozen": 3543,
+          "graded": 1878,
+          "pending": 1665,
+          "mae": 2.597,
+          "within_2": 0.566,
+          "within_5": 0.8552,
+          "mean_signed_error": -0.048
         },
         "minutes_adjusted": {
-          "frozen": 2673,
-          "graded": 1572,
-          "pending": 1101,
-          "mae": 2.591,
-          "within_2": 0.5617,
-          "within_5": 0.8556,
-          "mean_signed_error": 0.08
+          "frozen": 3543,
+          "graded": 1878,
+          "pending": 1665,
+          "mae": 2.601,
+          "within_2": 0.5634,
+          "within_5": 0.8536,
+          "mean_signed_error": -0.03
         }
       }
     },
@@ -356,96 +301,96 @@
       "by_market": {
         "nba|player_assists": {
           "baseline": {
-            "frozen": 1825,
-            "graded": 886,
-            "pending": 939,
-            "mae": 1.4,
-            "within_2": 0.7652,
-            "within_5": 0.9786,
-            "mean_signed_error": -0.042
+            "frozen": 2116,
+            "graded": 1305,
+            "pending": 811,
+            "mae": 1.384,
+            "within_2": 0.7686,
+            "within_5": 0.9801,
+            "mean_signed_error": -0.082
           },
           "hybrid": {
-            "frozen": 1328,
-            "graded": 524,
-            "pending": 804,
-            "mae": 1.428,
-            "within_2": 0.7672,
-            "within_5": 0.9752,
-            "mean_signed_error": 0.002
+            "frozen": 1618,
+            "graded": 942,
+            "pending": 676,
+            "mae": 1.395,
+            "within_2": 0.7696,
+            "within_5": 0.9788,
+            "mean_signed_error": -0.072
           },
           "minutes_adjusted": {
-            "frozen": 1820,
-            "graded": 886,
-            "pending": 934,
-            "mae": 1.4,
-            "within_2": 0.7641,
-            "within_5": 0.9786,
-            "mean_signed_error": -0.034
+            "frozen": 2110,
+            "graded": 1304,
+            "pending": 806,
+            "mae": 1.384,
+            "within_2": 0.7661,
+            "within_5": 0.9801,
+            "mean_signed_error": -0.075
           }
         },
         "nba|player_points": {
           "baseline": {
-            "frozen": 1825,
-            "graded": 886,
-            "pending": 939,
-            "mae": 4.683,
-            "within_2": 0.2698,
-            "within_5": 0.6253,
-            "mean_signed_error": 0.01
+            "frozen": 2116,
+            "graded": 1305,
+            "pending": 811,
+            "mae": 4.62,
+            "within_2": 0.2835,
+            "within_5": 0.6284,
+            "mean_signed_error": -0.102
           },
           "hybrid": {
-            "frozen": 1328,
-            "graded": 524,
-            "pending": 804,
-            "mae": 4.47,
-            "within_2": 0.2863,
-            "within_5": 0.6508,
-            "mean_signed_error": 0.24
+            "frozen": 1618,
+            "graded": 942,
+            "pending": 676,
+            "mae": 4.479,
+            "within_2": 0.2951,
+            "within_5": 0.6444,
+            "mean_signed_error": -0.011
           },
           "minutes_adjusted": {
-            "frozen": 1820,
-            "graded": 886,
-            "pending": 934,
-            "mae": 4.701,
-            "within_2": 0.2641,
-            "within_5": 0.6253,
-            "mean_signed_error": 0.051
+            "frozen": 2110,
+            "graded": 1304,
+            "pending": 806,
+            "mae": 4.632,
+            "within_2": 0.2776,
+            "within_5": 0.6304,
+            "mean_signed_error": -0.067
           }
         },
         "nba|player_rebounds": {
           "baseline": {
-            "frozen": 1825,
-            "graded": 886,
-            "pending": 939,
-            "mae": 1.882,
-            "within_2": 0.6343,
-            "within_5": 0.9492,
-            "mean_signed_error": -0.059
+            "frozen": 2116,
+            "graded": 1305,
+            "pending": 811,
+            "mae": 1.905,
+            "within_2": 0.6307,
+            "within_5": 0.9471,
+            "mean_signed_error": 0.003
           },
           "hybrid": {
-            "frozen": 1328,
-            "graded": 524,
-            "pending": 804,
-            "mae": 1.852,
-            "within_2": 0.645,
-            "within_5": 0.9466,
-            "mean_signed_error": -0.061
+            "frozen": 1618,
+            "graded": 942,
+            "pending": 676,
+            "mae": 1.894,
+            "within_2": 0.6359,
+            "within_5": 0.9469,
+            "mean_signed_error": 0.027
           },
           "minutes_adjusted": {
-            "frozen": 1820,
-            "graded": 886,
-            "pending": 934,
-            "mae": 1.886,
-            "within_2": 0.6343,
-            "within_5": 0.947,
-            "mean_signed_error": -0.044
+            "frozen": 2110,
+            "graded": 1304,
+            "pending": 806,
+            "mae": 1.904,
+            "within_2": 0.6334,
+            "within_5": 0.9479,
+            "mean_signed_error": 0.014
           }
         },
         "nfl|player_pass_tds": {
           "baseline": {
-            "frozen": 70,
+            "frozen": 95,
             "graded": 54,
-            "pending": 16,
+            "pending": 41,
             "mae": 1.099,
             "within_2": 0.9074,
             "within_5": 1.0,
@@ -454,9 +399,9 @@
         },
         "nfl|player_pass_yds": {
           "baseline": {
-            "frozen": 70,
+            "frozen": 95,
             "graded": 54,
-            "pending": 16,
+            "pending": 41,
             "mae": 64.651,
             "within_2": 0.0,
             "within_5": 0.037,
@@ -465,9 +410,9 @@
         },
         "nfl|player_reception_yds": {
           "baseline": {
-            "frozen": 554,
+            "frozen": 745,
             "graded": 404,
-            "pending": 150,
+            "pending": 341,
             "mae": 20.865,
             "within_2": 0.0545,
             "within_5": 0.1708,
@@ -476,9 +421,9 @@
         },
         "nfl|player_receptions": {
           "baseline": {
-            "frozen": 554,
+            "frozen": 745,
             "graded": 404,
-            "pending": 150,
+            "pending": 341,
             "mae": 1.537,
             "within_2": 0.7129,
             "within_5": 0.9851,
@@ -487,9 +432,9 @@
         },
         "nfl|player_rush_yds": {
           "baseline": {
-            "frozen": 235,
+            "frozen": 315,
             "graded": 168,
-            "pending": 67,
+            "pending": 147,
             "mae": 20.2,
             "within_2": 0.0774,
             "within_5": 0.2083,
@@ -499,31 +444,31 @@
       },
       "by_model": {
         "baseline": {
-          "frozen": 6958,
-          "graded": 3742,
-          "pending": 3216,
-          "mae": 6.16,
-          "within_2": 0.4947,
-          "within_5": 0.7536,
-          "mean_signed_error": 0.069
+          "frozen": 8343,
+          "graded": 4999,
+          "pending": 3344,
+          "mae": 5.264,
+          "within_2": 0.5137,
+          "within_5": 0.7788,
+          "mean_signed_error": 0.021
         },
         "hybrid": {
-          "frozen": 3984,
-          "graded": 1572,
-          "pending": 2412,
-          "mae": 2.583,
-          "within_2": 0.5662,
-          "within_5": 0.8575,
-          "mean_signed_error": 0.061
+          "frozen": 4854,
+          "graded": 2826,
+          "pending": 2028,
+          "mae": 2.589,
+          "within_2": 0.5669,
+          "within_5": 0.8567,
+          "mean_signed_error": -0.019
         },
         "minutes_adjusted": {
-          "frozen": 5460,
-          "graded": 2658,
-          "pending": 2802,
-          "mae": 2.662,
-          "within_2": 0.5542,
-          "within_5": 0.8503,
-          "mean_signed_error": -0.009
+          "frozen": 6330,
+          "graded": 3912,
+          "pending": 2418,
+          "mae": 2.64,
+          "within_2": 0.559,
+          "within_5": 0.8528,
+          "mean_signed_error": -0.043
         }
       }
     },
@@ -531,89 +476,89 @@
       "by_market": {
         "nba|player_assists": {
           "baseline": {
-            "frozen": 2117,
-            "graded": 886,
-            "pending": 1231,
-            "mae": 1.4,
-            "within_2": 0.7652,
-            "within_5": 0.9786,
-            "mean_signed_error": -0.042
+            "frozen": 2268,
+            "graded": 1305,
+            "pending": 963,
+            "mae": 1.384,
+            "within_2": 0.7686,
+            "within_5": 0.9801,
+            "mean_signed_error": -0.082
           },
           "hybrid": {
-            "frozen": 1619,
-            "graded": 524,
-            "pending": 1095,
-            "mae": 1.428,
-            "within_2": 0.7672,
-            "within_5": 0.9752,
-            "mean_signed_error": 0.002
+            "frozen": 1770,
+            "graded": 942,
+            "pending": 828,
+            "mae": 1.395,
+            "within_2": 0.7696,
+            "within_5": 0.9788,
+            "mean_signed_error": -0.072
           },
           "minutes_adjusted": {
-            "frozen": 2111,
-            "graded": 886,
-            "pending": 1225,
-            "mae": 1.4,
-            "within_2": 0.7641,
-            "within_5": 0.9786,
-            "mean_signed_error": -0.034
+            "frozen": 2262,
+            "graded": 1304,
+            "pending": 958,
+            "mae": 1.384,
+            "within_2": 0.7661,
+            "within_5": 0.9801,
+            "mean_signed_error": -0.075
           }
         },
         "nba|player_points": {
           "baseline": {
-            "frozen": 2117,
-            "graded": 886,
-            "pending": 1231,
-            "mae": 4.683,
-            "within_2": 0.2698,
-            "within_5": 0.6253,
-            "mean_signed_error": 0.01
+            "frozen": 2268,
+            "graded": 1305,
+            "pending": 963,
+            "mae": 4.62,
+            "within_2": 0.2835,
+            "within_5": 0.6284,
+            "mean_signed_error": -0.102
           },
           "hybrid": {
-            "frozen": 1619,
-            "graded": 524,
-            "pending": 1095,
-            "mae": 4.47,
-            "within_2": 0.2863,
-            "within_5": 0.6508,
-            "mean_signed_error": 0.24
+            "frozen": 1770,
+            "graded": 942,
+            "pending": 828,
+            "mae": 4.479,
+            "within_2": 0.2951,
+            "within_5": 0.6444,
+            "mean_signed_error": -0.011
           },
           "minutes_adjusted": {
-            "frozen": 2111,
-            "graded": 886,
-            "pending": 1225,
-            "mae": 4.701,
-            "within_2": 0.2641,
-            "within_5": 0.6253,
-            "mean_signed_error": 0.051
+            "frozen": 2262,
+            "graded": 1304,
+            "pending": 958,
+            "mae": 4.632,
+            "within_2": 0.2776,
+            "within_5": 0.6304,
+            "mean_signed_error": -0.067
           }
         },
         "nba|player_rebounds": {
           "baseline": {
-            "frozen": 2117,
-            "graded": 886,
-            "pending": 1231,
-            "mae": 1.882,
-            "within_2": 0.6343,
-            "within_5": 0.9492,
-            "mean_signed_error": -0.059
+            "frozen": 2268,
+            "graded": 1305,
+            "pending": 963,
+            "mae": 1.905,
+            "within_2": 0.6307,
+            "within_5": 0.9471,
+            "mean_signed_error": 0.003
           },
           "hybrid": {
-            "frozen": 1619,
-            "graded": 524,
-            "pending": 1095,
-            "mae": 1.852,
-            "within_2": 0.645,
-            "within_5": 0.9466,
-            "mean_signed_error": -0.061
+            "frozen": 1770,
+            "graded": 942,
+            "pending": 828,
+            "mae": 1.894,
+            "within_2": 0.6359,
+            "within_5": 0.9469,
+            "mean_signed_error": 0.027
           },
           "minutes_adjusted": {
-            "frozen": 2111,
-            "graded": 886,
-            "pending": 1225,
-            "mae": 1.886,
-            "within_2": 0.6343,
-            "within_5": 0.947,
-            "mean_signed_error": -0.044
+            "frozen": 2262,
+            "graded": 1304,
+            "pending": 958,
+            "mae": 1.904,
+            "within_2": 0.6334,
+            "within_5": 0.9479,
+            "mean_signed_error": 0.014
           }
         },
         "nfl|player_pass_tds": {
@@ -640,9 +585,9 @@
         },
         "nfl|player_reception_yds": {
           "baseline": {
-            "frozen": 840,
+            "frozen": 849,
             "graded": 404,
-            "pending": 436,
+            "pending": 445,
             "mae": 20.865,
             "within_2": 0.0545,
             "within_5": 0.1708,
@@ -651,9 +596,9 @@
         },
         "nfl|player_receptions": {
           "baseline": {
-            "frozen": 840,
+            "frozen": 849,
             "graded": 404,
-            "pending": 436,
+            "pending": 445,
             "mae": 1.537,
             "within_2": 0.7129,
             "within_5": 0.9851,
@@ -662,9 +607,9 @@
         },
         "nfl|player_rush_yds": {
           "baseline": {
-            "frozen": 360,
+            "frozen": 365,
             "graded": 168,
-            "pending": 192,
+            "pending": 197,
             "mae": 20.2,
             "within_2": 0.0774,
             "within_5": 0.2083,
@@ -674,31 +619,31 @@
       },
       "by_model": {
         "baseline": {
-          "frozen": 8607,
-          "graded": 3742,
-          "pending": 4865,
-          "mae": 6.16,
-          "within_2": 0.4947,
-          "within_5": 0.7536,
-          "mean_signed_error": 0.069
+          "frozen": 9083,
+          "graded": 4999,
+          "pending": 4084,
+          "mae": 5.264,
+          "within_2": 0.5137,
+          "within_5": 0.7788,
+          "mean_signed_error": 0.021
         },
         "hybrid": {
-          "frozen": 4857,
-          "graded": 1572,
-          "pending": 3285,
-          "mae": 2.583,
-          "within_2": 0.5662,
-          "within_5": 0.8575,
-          "mean_signed_error": 0.061
+          "frozen": 5310,
+          "graded": 2826,
+          "pending": 2484,
+          "mae": 2.589,
+          "within_2": 0.5669,
+          "within_5": 0.8567,
+          "mean_signed_error": -0.019
         },
         "minutes_adjusted": {
-          "frozen": 6333,
-          "graded": 2658,
-          "pending": 3675,
-          "mae": 2.662,
-          "within_2": 0.5542,
-          "within_5": 0.8503,
-          "mean_signed_error": -0.009
+          "frozen": 6786,
+          "graded": 3912,
+          "pending": 2874,
+          "mae": 2.64,
+          "within_2": 0.559,
+          "within_5": 0.8528,
+          "mean_signed_error": -0.043
         }
       }
     }

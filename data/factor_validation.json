@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:56:56.578461+00:00",
+  "generated_at": "2026-11-29T14:34:22.402950+00:00",
   "status": "walk_forward_research_only",
   "selection_thresholds": {
     "min_paired_holdout": 30,
@@ -7,32 +7,32 @@
   },
   "markets": {
     "player_points": {
-      "baseline_samples": 5169,
-      "baseline_mae": 4.658,
-      "paired_samples": 5165,
-      "paired_baseline_mae": 4.659,
-      "paired_minutes_mae": 4.655,
-      "relative_improvement": 0.0009,
+      "baseline_samples": 5653,
+      "baseline_mae": 4.633,
+      "paired_samples": 5648,
+      "paired_baseline_mae": 4.634,
+      "paired_minutes_mae": 4.632,
+      "relative_improvement": 0.0005,
       "selected_factor": "baseline",
       "status": "baseline_retained_insufficient_evidence"
     },
     "player_rebounds": {
-      "baseline_samples": 5169,
+      "baseline_samples": 5653,
       "baseline_mae": 1.909,
-      "paired_samples": 5165,
-      "paired_baseline_mae": 1.909,
-      "paired_minutes_mae": 1.907,
-      "relative_improvement": 0.0013,
+      "paired_samples": 5648,
+      "paired_baseline_mae": 1.91,
+      "paired_minutes_mae": 1.909,
+      "relative_improvement": 0.0009,
       "selected_factor": "baseline",
       "status": "baseline_retained_insufficient_evidence"
     },
     "player_assists": {
-      "baseline_samples": 5169,
-      "baseline_mae": 1.348,
-      "paired_samples": 5165,
-      "paired_baseline_mae": 1.348,
+      "baseline_samples": 5653,
+      "baseline_mae": 1.347,
+      "paired_samples": 5648,
+      "paired_baseline_mae": 1.347,
       "paired_minutes_mae": 1.348,
-      "relative_improvement": -0.0002,
+      "relative_improvement": -0.0006,
       "selected_factor": "baseline",
       "status": "baseline_retained_insufficient_evidence"
     }

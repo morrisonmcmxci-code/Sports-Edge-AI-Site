@@ -2,44 +2,44 @@
   "status": "prospective_frozen_pregame_comparison",
   "models": {
     "baseline": {
-      "games": 65,
-      "winner_accuracy": 0.5692,
-      "margin_mae": 11.315,
-      "total_mae": 15.625,
-      "moneyline_brier": 0.2334
+      "games": 70,
+      "winner_accuracy": 0.5571,
+      "margin_mae": 11.537,
+      "total_mae": 15.406,
+      "moneyline_brier": 0.2341
     },
     "challenger": {
-      "games": 65,
-      "winner_accuracy": 0.6462,
-      "margin_mae": 11.119,
-      "total_mae": 15.435,
-      "moneyline_brier": 0.2278
+      "games": 70,
+      "winner_accuracy": 0.6429,
+      "margin_mae": 11.389,
+      "total_mae": 15.229,
+      "moneyline_brier": 0.2295
     },
     "hybrid": {
-      "games": 37,
-      "winner_accuracy": 0.6486,
-      "margin_mae": 9.665,
-      "total_mae": 15.677,
-      "moneyline_brier": 0.2074
+      "games": 42,
+      "winner_accuracy": 0.6429,
+      "margin_mae": 10.259,
+      "total_mae": 15.305,
+      "moneyline_brier": 0.2121
     },
     "advanced": {
-      "games": 11,
-      "winner_accuracy": 0.6364,
-      "margin_mae": 8.852,
-      "total_mae": 17.591,
-      "moneyline_brier": 0.2164
+      "games": 16,
+      "winner_accuracy": 0.625,
+      "margin_mae": 10.592,
+      "total_mae": 16.222,
+      "moneyline_brier": 0.2263
     }
   },
   "total_points_accuracy": {
     "baseline": {
       "overall": {
-        "games": 65,
-        "mae": 15.625,
-        "rmse": 19.117,
-        "mean_signed_error": 5.455,
-        "within_5": 0.1538,
-        "within_10": 0.4154,
-        "within_15": 0.5692,
+        "games": 70,
+        "mae": 15.406,
+        "rmse": 18.81,
+        "mean_signed_error": 5.617,
+        "within_5": 0.1571,
+        "within_10": 0.4143,
+        "within_15": 0.5714,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -561,17 +561,57 @@
             "actual_total": 210,
             "signed_error": 13.3,
             "absolute_error": 13.3
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 226.4,
+            "actual_total": 207,
+            "signed_error": 19.4,
+            "absolute_error": 19.4
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 224.1,
+            "actual_total": 234,
+            "signed_error": -9.9,
+            "absolute_error": 9.9
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 235.3,
+            "actual_total": 215,
+            "signed_error": 20.3,
+            "absolute_error": 20.3
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 227.8,
+            "actual_total": 230,
+            "signed_error": -2.2,
+            "absolute_error": 2.2
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 235.0,
+            "actual_total": 224,
+            "signed_error": 11.0,
+            "absolute_error": 11.0
           }
         ]
       },
       "last_7_days": {
-        "games": 33,
-        "mae": 16.306,
-        "rmse": 20.029,
-        "mean_signed_error": 9.003,
-        "within_5": 0.1515,
-        "within_10": 0.3636,
-        "within_15": 0.5455,
+        "games": 38,
+        "mae": 15.813,
+        "rmse": 19.366,
+        "mean_signed_error": 8.834,
+        "within_5": 0.1579,
+        "within_10": 0.3684,
+        "within_15": 0.5526,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -837,17 +877,57 @@
             "actual_total": 210,
             "signed_error": 13.3,
             "absolute_error": 13.3
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 226.4,
+            "actual_total": 207,
+            "signed_error": 19.4,
+            "absolute_error": 19.4
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 224.1,
+            "actual_total": 234,
+            "signed_error": -9.9,
+            "absolute_error": 9.9
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 235.3,
+            "actual_total": 215,
+            "signed_error": 20.3,
+            "absolute_error": 20.3
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 227.8,
+            "actual_total": 230,
+            "signed_error": -2.2,
+            "absolute_error": 2.2
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 235.0,
+            "actual_total": 224,
+            "signed_error": 11.0,
+            "absolute_error": 11.0
           }
         ]
       },
       "last_30_days": {
-        "games": 65,
-        "mae": 15.625,
-        "rmse": 19.117,
-        "mean_signed_error": 5.455,
-        "within_5": 0.1538,
-        "within_10": 0.4154,
-        "within_15": 0.5692,
+        "games": 70,
+        "mae": 15.406,
+        "rmse": 18.81,
+        "mean_signed_error": 5.617,
+        "within_5": 0.1571,
+        "within_10": 0.4143,
+        "within_15": 0.5714,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -1369,19 +1449,59 @@
             "actual_total": 210,
             "signed_error": 13.3,
             "absolute_error": 13.3
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 226.4,
+            "actual_total": 207,
+            "signed_error": 19.4,
+            "absolute_error": 19.4
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 224.1,
+            "actual_total": 234,
+            "signed_error": -9.9,
+            "absolute_error": 9.9
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 235.3,
+            "actual_total": 215,
+            "signed_error": 20.3,
+            "absolute_error": 20.3
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 227.8,
+            "actual_total": 230,
+            "signed_error": -2.2,
+            "absolute_error": 2.2
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 235.0,
+            "actual_total": 224,
+            "signed_error": 11.0,
+            "absolute_error": 11.0
           }
         ]
       }
     },
     "challenger": {
       "overall": {
-        "games": 65,
-        "mae": 15.435,
-        "rmse": 19.058,
-        "mean_signed_error": 5.256,
-        "within_5": 0.1538,
-        "within_10": 0.4154,
-        "within_15": 0.5846,
+        "games": 70,
+        "mae": 15.229,
+        "rmse": 18.698,
+        "mean_signed_error": 5.226,
+        "within_5": 0.1429,
+        "within_10": 0.4,
+        "within_15": 0.5857,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -1903,17 +2023,57 @@
             "actual_total": 210,
             "signed_error": 12.17,
             "absolute_error": 12.17
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 222.64,
+            "actual_total": 207,
+            "signed_error": 15.64,
+            "absolute_error": 15.64
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 221.04,
+            "actual_total": 234,
+            "signed_error": -12.96,
+            "absolute_error": 12.96
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 232.42,
+            "actual_total": 215,
+            "signed_error": 17.42,
+            "absolute_error": 17.42
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 223.64,
+            "actual_total": 230,
+            "signed_error": -6.36,
+            "absolute_error": 6.36
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 234.38,
+            "actual_total": 224,
+            "signed_error": 10.38,
+            "absolute_error": 10.38
           }
         ]
       },
       "last_7_days": {
-        "games": 33,
-        "mae": 15.933,
-        "rmse": 19.918,
-        "mean_signed_error": 8.611,
-        "within_5": 0.1515,
-        "within_10": 0.3636,
-        "within_15": 0.5758,
+        "games": 38,
+        "mae": 15.488,
+        "rmse": 19.164,
+        "mean_signed_error": 8.113,
+        "within_5": 0.1316,
+        "within_10": 0.3421,
+        "within_15": 0.5789,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -2179,17 +2339,57 @@
             "actual_total": 210,
             "signed_error": 12.17,
             "absolute_error": 12.17
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 222.64,
+            "actual_total": 207,
+            "signed_error": 15.64,
+            "absolute_error": 15.64
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 221.04,
+            "actual_total": 234,
+            "signed_error": -12.96,
+            "absolute_error": 12.96
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 232.42,
+            "actual_total": 215,
+            "signed_error": 17.42,
+            "absolute_error": 17.42
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 223.64,
+            "actual_total": 230,
+            "signed_error": -6.36,
+            "absolute_error": 6.36
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 234.38,
+            "actual_total": 224,
+            "signed_error": 10.38,
+            "absolute_error": 10.38
           }
         ]
       },
       "last_30_days": {
-        "games": 65,
-        "mae": 15.435,
-        "rmse": 19.058,
-        "mean_signed_error": 5.256,
-        "within_5": 0.1538,
-        "within_10": 0.4154,
-        "within_15": 0.5846,
+        "games": 70,
+        "mae": 15.229,
+        "rmse": 18.698,
+        "mean_signed_error": 5.226,
+        "within_5": 0.1429,
+        "within_10": 0.4,
+        "within_15": 0.5857,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -2711,19 +2911,59 @@
             "actual_total": 210,
             "signed_error": 12.17,
             "absolute_error": 12.17
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 222.64,
+            "actual_total": 207,
+            "signed_error": 15.64,
+            "absolute_error": 15.64
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 221.04,
+            "actual_total": 234,
+            "signed_error": -12.96,
+            "absolute_error": 12.96
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 232.42,
+            "actual_total": 215,
+            "signed_error": 17.42,
+            "absolute_error": 17.42
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 223.64,
+            "actual_total": 230,
+            "signed_error": -6.36,
+            "absolute_error": 6.36
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 234.38,
+            "actual_total": 224,
+            "signed_error": 10.38,
+            "absolute_error": 10.38
           }
         ]
       }
     },
     "hybrid": {
       "overall": {
-        "games": 37,
-        "mae": 15.677,
-        "rmse": 19.359,
-        "mean_signed_error": 8.099,
-        "within_5": 0.1622,
-        "within_10": 0.3784,
-        "within_15": 0.5946,
+        "games": 42,
+        "mae": 15.305,
+        "rmse": 18.767,
+        "mean_signed_error": 7.881,
+        "within_5": 0.1667,
+        "within_10": 0.3571,
+        "within_15": 0.5952,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -3021,17 +3261,57 @@
             "actual_total": 210,
             "signed_error": 12.74,
             "absolute_error": 12.74
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 224.52,
+            "actual_total": 207,
+            "signed_error": 17.52,
+            "absolute_error": 17.52
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 222.57,
+            "actual_total": 234,
+            "signed_error": -11.43,
+            "absolute_error": 11.43
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 233.86,
+            "actual_total": 215,
+            "signed_error": 18.86,
+            "absolute_error": 18.86
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 225.72,
+            "actual_total": 230,
+            "signed_error": -4.28,
+            "absolute_error": 4.28
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 234.69,
+            "actual_total": 224,
+            "signed_error": 10.69,
+            "absolute_error": 10.69
           }
         ]
       },
       "last_7_days": {
-        "games": 33,
-        "mae": 16.111,
-        "rmse": 19.963,
-        "mean_signed_error": 8.808,
-        "within_5": 0.1818,
-        "within_10": 0.3636,
-        "within_15": 0.5758,
+        "games": 38,
+        "mae": 15.643,
+        "rmse": 19.247,
+        "mean_signed_error": 8.474,
+        "within_5": 0.1842,
+        "within_10": 0.3421,
+        "within_15": 0.5789,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -3297,17 +3577,57 @@
             "actual_total": 210,
             "signed_error": 12.74,
             "absolute_error": 12.74
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 224.52,
+            "actual_total": 207,
+            "signed_error": 17.52,
+            "absolute_error": 17.52
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 222.57,
+            "actual_total": 234,
+            "signed_error": -11.43,
+            "absolute_error": 11.43
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 233.86,
+            "actual_total": 215,
+            "signed_error": 18.86,
+            "absolute_error": 18.86
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 225.72,
+            "actual_total": 230,
+            "signed_error": -4.28,
+            "absolute_error": 4.28
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 234.69,
+            "actual_total": 224,
+            "signed_error": 10.69,
+            "absolute_error": 10.69
           }
         ]
       },
       "last_30_days": {
-        "games": 37,
-        "mae": 15.677,
-        "rmse": 19.359,
-        "mean_signed_error": 8.099,
-        "within_5": 0.1622,
-        "within_10": 0.3784,
-        "within_15": 0.5946,
+        "games": 42,
+        "mae": 15.305,
+        "rmse": 18.767,
+        "mean_signed_error": 7.881,
+        "within_5": 0.1667,
+        "within_10": 0.3571,
+        "within_15": 0.5952,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -3605,19 +3925,59 @@
             "actual_total": 210,
             "signed_error": 12.74,
             "absolute_error": 12.74
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 224.52,
+            "actual_total": 207,
+            "signed_error": 17.52,
+            "absolute_error": 17.52
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 222.57,
+            "actual_total": 234,
+            "signed_error": -11.43,
+            "absolute_error": 11.43
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 233.86,
+            "actual_total": 215,
+            "signed_error": 18.86,
+            "absolute_error": 18.86
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 225.72,
+            "actual_total": 230,
+            "signed_error": -4.28,
+            "absolute_error": 4.28
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 234.69,
+            "actual_total": 224,
+            "signed_error": 10.69,
+            "absolute_error": 10.69
           }
         ]
       }
     },
     "advanced": {
       "overall": {
-        "games": 11,
-        "mae": 17.591,
-        "rmse": 22.97,
-        "mean_signed_error": 17.236,
-        "within_5": 0.1818,
-        "within_10": 0.3636,
-        "within_15": 0.6364,
+        "games": 16,
+        "mae": 16.222,
+        "rmse": 20.615,
+        "mean_signed_error": 12.969,
+        "within_5": 0.125,
+        "within_10": 0.375,
+        "within_15": 0.5625,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -3707,17 +4067,57 @@
             "actual_total": 210,
             "signed_error": 13.17,
             "absolute_error": 13.17
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 222.96,
+            "actual_total": 207,
+            "signed_error": 15.96,
+            "absolute_error": 15.96
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 217.89,
+            "actual_total": 234,
+            "signed_error": -16.11,
+            "absolute_error": 16.11
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 234.32,
+            "actual_total": 215,
+            "signed_error": 19.32,
+            "absolute_error": 19.32
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 222.03,
+            "actual_total": 230,
+            "signed_error": -7.97,
+            "absolute_error": 7.97
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 230.7,
+            "actual_total": 224,
+            "signed_error": 6.7,
+            "absolute_error": 6.7
           }
         ]
       },
       "last_7_days": {
-        "games": 11,
-        "mae": 17.591,
-        "rmse": 22.97,
-        "mean_signed_error": 17.236,
-        "within_5": 0.1818,
-        "within_10": 0.3636,
-        "within_15": 0.6364,
+        "games": 16,
+        "mae": 16.222,
+        "rmse": 20.615,
+        "mean_signed_error": 12.969,
+        "within_5": 0.125,
+        "within_10": 0.375,
+        "within_15": 0.5625,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -3807,17 +4207,57 @@
             "actual_total": 210,
             "signed_error": 13.17,
             "absolute_error": 13.17
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 222.96,
+            "actual_total": 207,
+            "signed_error": 15.96,
+            "absolute_error": 15.96
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 217.89,
+            "actual_total": 234,
+            "signed_error": -16.11,
+            "absolute_error": 16.11
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 234.32,
+            "actual_total": 215,
+            "signed_error": 19.32,
+            "absolute_error": 19.32
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 222.03,
+            "actual_total": 230,
+            "signed_error": -7.97,
+            "absolute_error": 7.97
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 230.7,
+            "actual_total": 224,
+            "signed_error": 6.7,
+            "absolute_error": 6.7
           }
         ]
       },
       "last_30_days": {
-        "games": 11,
-        "mae": 17.591,
-        "rmse": 22.97,
-        "mean_signed_error": 17.236,
-        "within_5": 0.1818,
-        "within_10": 0.3636,
-        "within_15": 0.6364,
+        "games": 16,
+        "mae": 16.222,
+        "rmse": 20.615,
+        "mean_signed_error": 12.969,
+        "within_5": 0.125,
+        "within_10": 0.375,
+        "within_15": 0.5625,
         "exact_total_rate": 0.0,
         "games_detail": [
           {
@@ -3907,6 +4347,46 @@
             "actual_total": 210,
             "signed_error": 13.17,
             "absolute_error": 13.17
+          },
+          {
+            "game_id": "401910046",
+            "start_time": "2026-11-28T22:00:00+00:00",
+            "projected_total": 222.96,
+            "actual_total": 207,
+            "signed_error": 15.96,
+            "absolute_error": 15.96
+          },
+          {
+            "game_id": "401910047",
+            "start_time": "2026-11-28T23:00:00+00:00",
+            "projected_total": 217.89,
+            "actual_total": 234,
+            "signed_error": -16.11,
+            "absolute_error": 16.11
+          },
+          {
+            "game_id": "401910048",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 234.32,
+            "actual_total": 215,
+            "signed_error": 19.32,
+            "absolute_error": 19.32
+          },
+          {
+            "game_id": "401910049",
+            "start_time": "2026-11-29T01:00:00+00:00",
+            "projected_total": 222.03,
+            "actual_total": 230,
+            "signed_error": -7.97,
+            "absolute_error": 7.97
+          },
+          {
+            "game_id": "401910050",
+            "start_time": "2026-11-29T01:30:00+00:00",
+            "projected_total": 230.7,
+            "actual_total": 224,
+            "signed_error": 6.7,
+            "absolute_error": 6.7
           }
         ]
       }
@@ -3914,13 +4394,13 @@
   },
   "retrospective_hybrid_total_points_accuracy": {
     "overall": {
-      "games": 65,
-      "mae": 15.525,
-      "rmse": 19.082,
-      "mean_signed_error": 5.356,
-      "within_5": 0.1692,
-      "within_10": 0.4154,
-      "within_15": 0.5846,
+      "games": 70,
+      "mae": 15.313,
+      "rmse": 18.744,
+      "mean_signed_error": 5.421,
+      "within_5": 0.1714,
+      "within_10": 0.4,
+      "within_15": 0.5857,
       "exact_total_rate": 0.0,
       "games_detail": [
         {
@@ -4442,17 +4922,57 @@
           "actual_total": 210,
           "signed_error": 12.735,
           "absolute_error": 12.735
+        },
+        {
+          "game_id": "401910046",
+          "start_time": "2026-11-28T22:00:00+00:00",
+          "projected_total": 224.51999999999998,
+          "actual_total": 207,
+          "signed_error": 17.52,
+          "absolute_error": 17.52
+        },
+        {
+          "game_id": "401910047",
+          "start_time": "2026-11-28T23:00:00+00:00",
+          "projected_total": 222.57,
+          "actual_total": 234,
+          "signed_error": -11.43,
+          "absolute_error": 11.43
+        },
+        {
+          "game_id": "401910048",
+          "start_time": "2026-11-29T01:00:00+00:00",
+          "projected_total": 233.86,
+          "actual_total": 215,
+          "signed_error": 18.86,
+          "absolute_error": 18.86
+        },
+        {
+          "game_id": "401910049",
+          "start_time": "2026-11-29T01:00:00+00:00",
+          "projected_total": 225.72,
+          "actual_total": 230,
+          "signed_error": -4.28,
+          "absolute_error": 4.28
+        },
+        {
+          "game_id": "401910050",
+          "start_time": "2026-11-29T01:30:00+00:00",
+          "projected_total": 234.69,
+          "actual_total": 224,
+          "signed_error": 10.69,
+          "absolute_error": 10.69
         }
       ]
     },
     "last_7_days": {
-      "games": 33,
-      "mae": 16.11,
-      "rmse": 19.963,
-      "mean_signed_error": 8.807,
-      "within_5": 0.1818,
-      "within_10": 0.3636,
-      "within_15": 0.5758,
+      "games": 38,
+      "mae": 15.642,
+      "rmse": 19.247,
+      "mean_signed_error": 8.474,
+      "within_5": 0.1842,
+      "within_10": 0.3421,
+      "within_15": 0.5789,
       "exact_total_rate": 0.0,
       "games_detail": [
         {
@@ -4718,17 +5238,57 @@
           "actual_total": 210,
           "signed_error": 12.735,
           "absolute_error": 12.735
+        },
+        {
+          "game_id": "401910046",
+          "start_time": "2026-11-28T22:00:00+00:00",
+          "projected_total": 224.51999999999998,
+          "actual_total": 207,
+          "signed_error": 17.52,
+          "absolute_error": 17.52
+        },
+        {
+          "game_id": "401910047",
+          "start_time": "2026-11-28T23:00:00+00:00",
+          "projected_total": 222.57,
+          "actual_total": 234,
+          "signed_error": -11.43,
+          "absolute_error": 11.43
+        },
+        {
+          "game_id": "401910048",
+          "start_time": "2026-11-29T01:00:00+00:00",
+          "projected_total": 233.86,
+          "actual_total": 215,
+          "signed_error": 18.86,
+          "absolute_error": 18.86
+        },
+        {
+          "game_id": "401910049",
+          "start_time": "2026-11-29T01:00:00+00:00",
+          "projected_total": 225.72,
+          "actual_total": 230,
+          "signed_error": -4.28,
+          "absolute_error": 4.28
+        },
+        {
+          "game_id": "401910050",
+          "start_time": "2026-11-29T01:30:00+00:00",
+          "projected_total": 234.69,
+          "actual_total": 224,
+          "signed_error": 10.69,
+          "absolute_error": 10.69
         }
       ]
     },
     "last_30_days": {
-      "games": 65,
-      "mae": 15.525,
-      "rmse": 19.082,
-      "mean_signed_error": 5.356,
-      "within_5": 0.1692,
-      "within_10": 0.4154,
-      "within_15": 0.5846,
+      "games": 70,
+      "mae": 15.313,
+      "rmse": 18.744,
+      "mean_signed_error": 5.421,
+      "within_5": 0.1714,
+      "within_10": 0.4,
+      "within_15": 0.5857,
       "exact_total_rate": 0.0,
       "games_detail": [
         {
@@ -5250,16 +5810,56 @@
           "actual_total": 210,
           "signed_error": 12.735,
           "absolute_error": 12.735
+        },
+        {
+          "game_id": "401910046",
+          "start_time": "2026-11-28T22:00:00+00:00",
+          "projected_total": 224.51999999999998,
+          "actual_total": 207,
+          "signed_error": 17.52,
+          "absolute_error": 17.52
+        },
+        {
+          "game_id": "401910047",
+          "start_time": "2026-11-28T23:00:00+00:00",
+          "projected_total": 222.57,
+          "actual_total": 234,
+          "signed_error": -11.43,
+          "absolute_error": 11.43
+        },
+        {
+          "game_id": "401910048",
+          "start_time": "2026-11-29T01:00:00+00:00",
+          "projected_total": 233.86,
+          "actual_total": 215,
+          "signed_error": 18.86,
+          "absolute_error": 18.86
+        },
+        {
+          "game_id": "401910049",
+          "start_time": "2026-11-29T01:00:00+00:00",
+          "projected_total": 225.72,
+          "actual_total": 230,
+          "signed_error": -4.28,
+          "absolute_error": 4.28
+        },
+        {
+          "game_id": "401910050",
+          "start_time": "2026-11-29T01:30:00+00:00",
+          "projected_total": 234.69,
+          "actual_total": 224,
+          "signed_error": 10.69,
+          "absolute_error": 10.69
         }
       ]
     }
   },
   "retrospective_hybrid_blend_not_frozen": {
-    "games": 65,
-    "winner_accuracy": 0.5692,
-    "margin_mae": 11.192,
-    "total_mae": 15.525,
-    "moneyline_brier": 0.2303
+    "games": 70,
+    "winner_accuracy": 0.5714,
+    "margin_mae": 11.44,
+    "total_mae": 15.313,
+    "moneyline_brier": 0.2315
   },
   "note": "Prospective hybrid counts only genuinely frozen hybrid forecasts. Historical hybrid is a counterfactual blend of previously frozen inputs, not a frozen hybrid pick. Historical model versions may share totals; new experimental totals require prospective validation; no sportsbook ROI."
 }

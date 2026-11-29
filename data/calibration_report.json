@@ -3,10 +3,10 @@
   "min_samples_to_evaluate": 100,
   "by_league": {
     "nba": {
-      "graded": 105,
+      "graded": 110,
       "status": "evaluation_ready",
-      "brier": 0.23553,
-      "log_loss": 0.66449,
+      "brier": 0.23587,
+      "log_loss": 0.66525,
       "calibration_bins": [
         {
           "range": "10-20%",
@@ -22,27 +22,27 @@
         },
         {
           "range": "30-40%",
-          "count": 13,
-          "predicted_home_win_rate": 0.3371,
-          "observed_home_win_rate": 0.2308
+          "count": 14,
+          "predicted_home_win_rate": 0.3366,
+          "observed_home_win_rate": 0.2857
         },
         {
           "range": "40-50%",
-          "count": 18,
-          "predicted_home_win_rate": 0.4435,
-          "observed_home_win_rate": 0.4444
+          "count": 20,
+          "predicted_home_win_rate": 0.4474,
+          "observed_home_win_rate": 0.4
         },
         {
           "range": "50-60%",
-          "count": 16,
-          "predicted_home_win_rate": 0.5554,
-          "observed_home_win_rate": 0.375
+          "count": 17,
+          "predicted_home_win_rate": 0.5575,
+          "observed_home_win_rate": 0.4118
         },
         {
           "range": "60-70%",
-          "count": 16,
-          "predicted_home_win_rate": 0.6473,
-          "observed_home_win_rate": 0.4375
+          "count": 17,
+          "predicted_home_win_rate": 0.6467,
+          "observed_home_win_rate": 0.4706
         },
         {
           "range": "70-80%",
@@ -66,15 +66,15 @@
       "auto_retraining_enabled": false,
       "paired_player_shadow_comparison": {
         "status": "insufficient_paired_games",
-        "graded": 76,
+        "graded": 81,
         "minimum_paired_games": 100,
         "live_model": {
-          "brier": 0.23428,
-          "log_loss": 0.66481
+          "brier": 0.23482,
+          "log_loss": 0.66582
         },
         "player_shadow": {
-          "brier": 0.22241,
-          "log_loss": 0.63527
+          "brier": 0.22499,
+          "log_loss": 0.64065
         },
         "winner_not_selected": true
       }

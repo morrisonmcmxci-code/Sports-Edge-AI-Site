@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-28T13:57:55.625746+00:00",
+  "generated_at": "2026-11-29T14:35:36.675965+00:00",
   "status": "diagnostics_not_causal_attribution",
   "roster": {
     "players": {
       "nba": 531,
-      "nfl": 2563
+      "nfl": 2561
     },
     "missing_boxscore_counts": {
       "nba": 24,
-      "nfl": 520
+      "nfl": 523
     },
     "multiple_team_assignments": [],
     "latest_boxscore_team_discrepancies": [
@@ -19,24 +19,6 @@
         "roster_team_id": "1",
         "last_boxscore_team_id": "13",
         "last_boxscore_date": "2026-10-17T02:30:00+00:00",
-        "reason_unverified": "trade_or_stale_roster_or_historical_team"
-      },
-      {
-        "league": "nba",
-        "player_id": "5105817",
-        "player": "Carson Cooper",
-        "roster_team_id": "13",
-        "last_boxscore_team_id": "29",
-        "last_boxscore_date": "2026-11-01T00:00:00+00:00",
-        "reason_unverified": "trade_or_stale_roster_or_historical_team"
-      },
-      {
-        "league": "nba",
-        "player_id": "4702384",
-        "player": "Nique Clifford",
-        "roster_team_id": "25",
-        "last_boxscore_team_id": "23",
-        "last_boxscore_date": "2026-11-26T03:00:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
       {
@@ -158,6 +140,15 @@
       },
       {
         "league": "nfl",
+        "player_id": "4685477",
+        "player": "Jam Miller",
+        "roster_team_id": "1",
+        "last_boxscore_team_id": "17",
+        "last_boxscore_date": "2026-08-22T23:00:00+00:00",
+        "reason_unverified": "trade_or_stale_roster_or_historical_team"
+      },
+      {
+        "league": "nfl",
         "player_id": "4575860",
         "player": "Robert Longerbeam",
         "roster_team_id": "1",
@@ -185,15 +176,6 @@
       },
       {
         "league": "nfl",
-        "player_id": "4685477",
-        "player": "Jam Miller",
-        "roster_team_id": "1",
-        "last_boxscore_team_id": "17",
-        "last_boxscore_date": "2026-08-22T23:00:00+00:00",
-        "reason_unverified": "trade_or_stale_roster_or_historical_team"
-      },
-      {
-        "league": "nfl",
         "player_id": "4426332",
         "player": "Zacch Pickens",
         "roster_team_id": "1",
@@ -208,6 +190,15 @@
         "roster_team_id": "1",
         "last_boxscore_team_id": "23",
         "last_boxscore_date": "2026-11-01T18:00:00+00:00",
+        "reason_unverified": "trade_or_stale_roster_or_historical_team"
+      },
+      {
+        "league": "nfl",
+        "player_id": "4877203",
+        "player": "Gage Larvadain",
+        "roster_team_id": "33",
+        "last_boxscore_team_id": "5",
+        "last_boxscore_date": "2026-08-28T00:00:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
       {
@@ -235,15 +226,6 @@
         "roster_team_id": "33",
         "last_boxscore_team_id": "23",
         "last_boxscore_date": "2026-09-27T17:00:00+00:00",
-        "reason_unverified": "trade_or_stale_roster_or_historical_team"
-      },
-      {
-        "league": "nfl",
-        "player_id": "4877203",
-        "player": "Gage Larvadain",
-        "roster_team_id": "33",
-        "last_boxscore_team_id": "5",
-        "last_boxscore_date": "2026-08-28T00:00:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
       {
@@ -284,6 +266,15 @@
       },
       {
         "league": "nfl",
+        "player_id": "4575115",
+        "player": "Dan Jackson",
+        "roster_team_id": "29",
+        "last_boxscore_team_id": "8",
+        "last_boxscore_date": "2026-08-29T17:00:00+00:00",
+        "reason_unverified": "trade_or_stale_roster_or_historical_team"
+      },
+      {
+        "league": "nfl",
         "player_id": "4432374",
         "player": "Ahmani Marshall",
         "roster_team_id": "29",
@@ -298,15 +289,6 @@
         "roster_team_id": "29",
         "last_boxscore_team_id": "1",
         "last_boxscore_date": "2026-08-22T17:00:00+00:00",
-        "reason_unverified": "trade_or_stale_roster_or_historical_team"
-      },
-      {
-        "league": "nfl",
-        "player_id": "4360203",
-        "player": "Elijah Jones",
-        "roster_team_id": "3",
-        "last_boxscore_team_id": "22",
-        "last_boxscore_date": "2026-08-29T00:00:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
       {
@@ -342,6 +324,15 @@
         "player": "Josh Butler",
         "roster_team_id": "3",
         "last_boxscore_team_id": "6",
+        "last_boxscore_date": "2026-08-29T00:00:00+00:00",
+        "reason_unverified": "trade_or_stale_roster_or_historical_team"
+      },
+      {
+        "league": "nfl",
+        "player_id": "4360203",
+        "player": "Elijah Jones",
+        "roster_team_id": "3",
+        "last_boxscore_team_id": "22",
         "last_boxscore_date": "2026-08-29T00:00:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
@@ -626,6 +617,15 @@
       },
       {
         "league": "nfl",
+        "player_id": "5153650",
+        "player": "Davon Booth",
+        "roster_team_id": "11",
+        "last_boxscore_team_id": "5",
+        "last_boxscore_date": "2026-08-28T00:00:00+00:00",
+        "reason_unverified": "trade_or_stale_roster_or_historical_team"
+      },
+      {
+        "league": "nfl",
         "player_id": "4039034",
         "player": "Shane Buechele",
         "roster_team_id": "11",
@@ -640,15 +640,6 @@
         "roster_team_id": "11",
         "last_boxscore_team_id": "9",
         "last_boxscore_date": "2026-08-29T00:00:00+00:00",
-        "reason_unverified": "trade_or_stale_roster_or_historical_team"
-      },
-      {
-        "league": "nfl",
-        "player_id": "5153650",
-        "player": "Davon Booth",
-        "roster_team_id": "11",
-        "last_boxscore_team_id": "5",
-        "last_boxscore_date": "2026-08-28T00:00:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
       {
@@ -743,11 +734,11 @@
       },
       {
         "league": "nfl",
-        "player_id": "5150999",
-        "player": "David Blay Jr.",
-        "roster_team_id": "13",
-        "last_boxscore_team_id": "21",
-        "last_boxscore_date": "2026-08-29T00:00:00+00:00",
+        "player_id": "4569001",
+        "player": "Cameron Ross",
+        "roster_team_id": "12",
+        "last_boxscore_team_id": "7",
+        "last_boxscore_date": "2026-08-29T01:00:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
       {
@@ -757,6 +748,15 @@
         "roster_team_id": "13",
         "last_boxscore_team_id": "23",
         "last_boxscore_date": "2026-08-27T23:00:00+00:00",
+        "reason_unverified": "trade_or_stale_roster_or_historical_team"
+      },
+      {
+        "league": "nfl",
+        "player_id": "5150999",
+        "player": "David Blay Jr.",
+        "roster_team_id": "13",
+        "last_boxscore_team_id": "21",
+        "last_boxscore_date": "2026-08-29T00:00:00+00:00",
         "reason_unverified": "trade_or_stale_roster_or_historical_team"
       },
       {
@@ -1392,7 +1392,7 @@
     ]
   },
   "projection_integrity": {
-    "unverified_player_market_rows": 33,
+    "unverified_player_market_rows": 38,
     "examples": [
       {
         "league": "nba",
@@ -1564,6 +1564,18 @@
       },
       {
         "league": "nfl",
+        "player": "Cody White",
+        "player_id": "4241983",
+        "market": "player_reception_yds"
+      },
+      {
+        "league": "nfl",
+        "player": "Cody White",
+        "player_id": "4241983",
+        "market": "player_receptions"
+      },
+      {
+        "league": "nfl",
         "player": "LaJohntay Wester",
         "player_id": "4690143",
         "market": "player_reception_yds"
@@ -1572,6 +1584,24 @@
         "league": "nfl",
         "player": "LaJohntay Wester",
         "player_id": "4690143",
+        "market": "player_receptions"
+      },
+      {
+        "league": "nfl",
+        "player": "Jaleel McLaughlin",
+        "player_id": "4722893",
+        "market": "player_rush_yds"
+      },
+      {
+        "league": "nfl",
+        "player": "Jaleel McLaughlin",
+        "player_id": "4722893",
+        "market": "player_reception_yds"
+      },
+      {
+        "league": "nfl",
+        "player": "Jaleel McLaughlin",
+        "player_id": "4722893",
         "market": "player_receptions"
       },
       {
@@ -1595,71 +1625,71 @@
     ]
   },
   "frozen_accuracy": {
-    "graded": 7972,
-    "pending": 11825,
+    "graded": 11737,
+    "pending": 9442,
     "by_market_model": [
       {
         "league": "nba",
         "market": "player_assists",
         "model": "baseline",
-        "graded": 886,
-        "mae": 1.4
+        "graded": 1305,
+        "mae": 1.384
       },
       {
         "league": "nba",
         "market": "player_assists",
         "model": "hybrid",
-        "graded": 524,
-        "mae": 1.428
+        "graded": 942,
+        "mae": 1.395
       },
       {
         "league": "nba",
         "market": "player_assists",
         "model": "minutes_adjusted",
-        "graded": 886,
-        "mae": 1.4
+        "graded": 1304,
+        "mae": 1.384
       },
       {
         "league": "nba",
         "market": "player_points",
         "model": "baseline",
-        "graded": 886,
-        "mae": 4.683
+        "graded": 1305,
+        "mae": 4.62
       },
       {
         "league": "nba",
         "market": "player_points",
         "model": "hybrid",
-        "graded": 524,
-        "mae": 4.47
+        "graded": 942,
+        "mae": 4.479
       },
       {
         "league": "nba",
         "market": "player_points",
         "model": "minutes_adjusted",
-        "graded": 886,
-        "mae": 4.701
+        "graded": 1304,
+        "mae": 4.632
       },
       {
         "league": "nba",
         "market": "player_rebounds",
         "model": "baseline",
-        "graded": 886,
-        "mae": 1.882
+        "graded": 1305,
+        "mae": 1.905
       },
       {
         "league": "nba",
         "market": "player_rebounds",
         "model": "hybrid",
-        "graded": 524,
-        "mae": 1.852
+        "graded": 942,
+        "mae": 1.894
       },
       {
         "league": "nba",
         "market": "player_rebounds",
         "model": "minutes_adjusted",
-        "graded": 886,
-        "mae": 1.886
+        "graded": 1304,
+        "mae": 1.904
       },
       {
         "league": "nfl",
