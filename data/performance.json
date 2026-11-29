@@ -3,12 +3,12 @@
   "by_league": {
     "nba": {
       "tracked": 127,
-      "pending": 22,
+      "pending": 17,
       "pushes": 0,
-      "graded": 105,
-      "correct": 63,
-      "accuracy": 0.6,
-      "brier": 0.2355
+      "graded": 110,
+      "correct": 67,
+      "accuracy": 0.6091,
+      "brier": 0.2359
     },
     "nfl": {
       "tracked": 55,
